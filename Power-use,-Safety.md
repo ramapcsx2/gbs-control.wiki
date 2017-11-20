@@ -1,6 +1,7 @@
 ## I2C currents (SDA, SCL)
-The GBS board has I2C pull up resistors installed. 
-To drive the bus, the Arduino has to sink this much current:  
+The GBS board has I2C pull up resistors to 3.3V installed. 
+To drive the bus, the Arduino has to pull them down.  
+It has to sink this much current:  
 measured: 0.41mA typical, 0.71mA maximum  
 allowed (ATmega328p): up to 40mA  
 Verdict: Safe!  
