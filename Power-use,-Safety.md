@@ -18,7 +18,7 @@ There won't be any current flowing through these pins.
 Verdict: Safe!
 
 ## General
-All Arduino <> GBS connections must never drive an output pin.
+All Arduino <> GBS connections must never drive an output pin high.
 It is allowed to pull an output low.  
 (The I2C bus works that way.)
 If this rule is followed, a 5V Arduino may be used on the GBS.  
