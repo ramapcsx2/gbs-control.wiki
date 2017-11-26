@@ -1,6 +1,6 @@
 ## GBS-control hardware guide (wip)
 
-# Build a SCART RGB to VGA adapter
+# SCART RGB to VGA adapter
 (todo)
 
 # Basic Arduino Install
@@ -17,12 +17,21 @@ This setup doesn't require soldering.
 
 Power up the GBS. There should be no picture now, confirming that the onboard processor is disabled.
 Power up your Arduino. You should get a picture after a few seconds.
-That's all! The Arduino will manage the scaler by itself now.
 
 # Connect VSYNC
 To enable automatic image position and timing adjustment, the Arduino needs to know some timings.
 At this time, only the VSYNC line is required. Choose one of the 3 alternatives and solder a wire to Arduino pin 10.
 ![](https://i.imgur.com/Jd7VGTo.jpg)
 
+# Arduino pin assignment
+Note that these assignments could change but I will try to avoid that.
+Power pins are excluded. Some pins aren't used at this time.
+   
+Pin 4: SCL  
+Pin 5: SDA  
+Pin 10: VSYNC  
+Pin 11: HSYNC  
+Pin A0: Red channel of VGA output  
+   
 # Troubleshooting
 (todo)
