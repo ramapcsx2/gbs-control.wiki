@@ -19,5 +19,10 @@ Power up the GBS. There should be no picture now, confirming that the onboard pr
 Power up your Arduino. You should get a picture after a few seconds.
 That's all! The Arduino will manage the scaler by itself now.
 
+# Connect VSYNC
+To enable automatic image position and timing adjustment, the Arduino needs to know some timings.
+At this time, only the VSYNC line is required. Choose one of the 3 alternatives and solder a wire to Arduino pin 10.
+![](https://i.imgur.com/Jd7VGTo.jpg)
+
 # Troubleshooting
 (todo)
