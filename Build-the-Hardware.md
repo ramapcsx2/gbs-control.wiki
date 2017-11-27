@@ -15,8 +15,8 @@ This setup doesn't require soldering.
 - Connect Arduino pin A5 to the GBS SCL pin on the second programming port.
 ![](https://i.imgur.com/RKoUvR3.jpg)
 
-Power up the GBS. There should be no picture now, confirming that the onboard processor is disabled.
-Power up your Arduino. You should get a picture after a few seconds.
+Power up the GBS alone. There will be no picture now, confirming that the onboard processor is disabled.
+Power up your Arduino. You should get a picture after a few seconds. If you don't, head over to Troubleshooting.
 
 # Connect VSYNC
 To enable automatic image position and timing adjustment, the Arduino needs to know some timings.
@@ -35,4 +35,5 @@ Pin 11: HSYNC
 Pin A0: Red channel of VGA output  
    
 # Troubleshooting
-(todo)
+### No Picture
+Are SDA / SCL reversed? It's safe to reverse them and try again.
