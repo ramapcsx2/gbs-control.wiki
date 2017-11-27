@@ -13,7 +13,7 @@ This setup doesn't require soldering.
 - Connect Arduino ground to a convenient ground point on the GBS. Make sure the connection is solid.
 - Connect Arduino pin A4 to the GBS SDA pin on the second programming port.
 - Connect Arduino pin A5 to the GBS SCL pin on the second programming port.
-![](https://i.imgur.com/wzvlH4I.jpg)
+![](https://i.imgur.com/RKoUvR3.jpg)
 
 Power up the GBS. There should be no picture now, confirming that the onboard processor is disabled.
 Power up your Arduino. You should get a picture after a few seconds.
