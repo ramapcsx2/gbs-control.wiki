@@ -2,6 +2,7 @@
 
 # SCART RGB to VGA adapter
 (todo)
+Meanwhile, you can get some good inspiration here: https://shmups.system11.org/viewtopic.php?f=6&t=35423
 
 # Basic Arduino Install
 The most basic installation requires an Arduino Uno (or similar), a bit of cabling and a jumper for disabling the onboard processor.
