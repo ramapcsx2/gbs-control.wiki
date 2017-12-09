@@ -43,4 +43,5 @@ A multimeter set to DC voltage measurement should not show above ~3V between Syn
    
 # Troubleshooting
 ### No Picture
-Are SDA / SCL reversed? It's safe to reverse them and try again.
+- Are SDA / SCL reversed? It's safe to reverse them and try again.
+- Forgot to install the jumper on the GBS?
