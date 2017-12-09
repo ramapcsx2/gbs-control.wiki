@@ -1,9 +1,5 @@
 ## GBS-control hardware guide (wip)
 
-# SCART RGB to VGA adapter
-(todo)
-Meanwhile, you can get some good inspiration here: https://shmups.system11.org/viewtopic.php?f=6&t=35423
-
 # Basic Arduino Install
 The most basic installation requires an Arduino Uno (or similar), a bit of cabling and a jumper for disabling the onboard processor.
 The Arduino has to be powered separately, usually by the development PC USB port.
@@ -34,6 +30,16 @@ Pin A5: SCL
 Pin 10: VSYNC  
 Pin 11: HSYNC  
 Pin A0: Red channel of VGA output  
+   
+# SCART RGB to VGA adapter
+If you want to build an adapter, here is some good inspiration: https://shmups.system11.org/viewtopic.php?f=6&t=35423
+
+The ArcadeForge Sync Strike is a solution that will work, if you don't want to build an adapter yourself.   
+http://arcadeforge.net/Scaler-and-Strike-Devices/Sync-Strike::15.html?language=en   
+But beware, I've had a report that a Sync Strike didn't have a series resistor after the LM1881.    
+This will cause it to feed close to 5V into a 3.3V device.   
+Please check if yours has at least a 470 Ohm (or more) resistor in series between LM1881 and the Sync input into the GBS.   
+A multimeter set to DC voltage measurement should not show above ~3V between Sync in and ground.
    
 # Troubleshooting
 ### No Picture
