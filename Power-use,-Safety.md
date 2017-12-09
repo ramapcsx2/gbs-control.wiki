@@ -18,8 +18,7 @@ There won't be any current flowing through these pins.
 Verdict: Safe!
 
 ## General
-All Arduino <> GBS connections must never drive an output pin high.
-It is allowed to pull an output low.  
-(The I2C bus works that way.)
+All Arduino > GBS connections must never drive an output pin high.   
+It is allowed to pull an output low though. (That is how the I2C bus works.)   
 If this rule is followed, a 5V Arduino may be used on the GBS.  
-Input pins are always safe. The ATmega328 on Arduinos works with VIH = 0.6 * VCC = 3.0V
+Pins set to Input are always safe. The ATmega328 on Arduinos works with VIH = 0.6 * VCC = 3.0V
