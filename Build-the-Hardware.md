@@ -28,7 +28,7 @@ Power pins are excluded. Some pins aren't used at this time.
 Pin A4: SDA  
 Pin A5: SCL  
 Pin 10: VSYNC  
-Pin 11: HSYNC  
+_Pin 11: HSYNC_ (not used yet)
 Pin A0: Red channel of VGA output  
    
 # SCART RGB to VGA adapter
