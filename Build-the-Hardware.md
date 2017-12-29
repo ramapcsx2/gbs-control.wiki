@@ -39,8 +39,17 @@ http://arcadeforge.net/Scaler-and-Strike-Devices/Sync-Strike::15.html?language=e
 But beware, I've had a report that a Sync Strike didn't have a series resistor after the LM1881.    
 This will cause it to feed close to 5V into a 3.3V device.   
 Please check if yours has at least a 470 Ohm (or more) resistor in series between LM1881 and the Sync input into the GBS.   
-A multimeter set to DC voltage measurement should not show above ~3V between Sync in and ground.
-   
+A multimeter set to DC voltage measurement should not show above ~3V between Sync in and ground.   
+Please see the Sync topic for more information.   
+
+# Sync
+I recommend that you use a properly built sync stripper to extract and amplify the various forms of RGBS sync.   
+Unfortunately, quite a few guides show an LM1881 circuit that is missing components.   
+Please ensure your circuit has a 75 Ohm to ground (termination) resistor on the sync input, as well as a 470 Ohm series (dampening) resistor on the sync output.
+User viletim explains it perfectly:   
+https://shmups.system11.org/viewtopic.php?f=6&t=55948&p=1153713#p1153713   
+https://shmups.system11.org/viewtopic.php?p=1153077#p1153077
+
 # Troubleshooting
 ### No Picture
 - Are SDA / SCL reversed? It's safe to reverse them and try again.
