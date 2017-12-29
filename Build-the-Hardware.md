@@ -45,7 +45,7 @@ Please see the Sync topic for more information.
 # Sync
 I recommend that you use a properly built sync stripper to extract and amplify the various forms of RGBS sync.   
 Unfortunately, quite a few guides show an LM1881 circuit that is missing components.   
-Please ensure your circuit has a 75 Ohm to ground (termination) resistor on the sync input, as well as a 470 Ohm series (dampening) resistor on the sync output.
+Please ensure your circuit has a 75 Ohm to ground (termination) resistor on the sync input, as well as a 470 Ohm series (attenuation) resistor on the sync output.
 User viletim explains it perfectly:   
 https://shmups.system11.org/viewtopic.php?f=6&t=55948&p=1153713#p1153713   
 https://shmups.system11.org/viewtopic.php?p=1153077#p1153077
