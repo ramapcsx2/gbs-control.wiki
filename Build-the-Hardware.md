@@ -22,14 +22,11 @@ At this time, only the VSYNC line is required. Choose one of the 3 alternatives 
 
 # Arduino pin assignment
 Note that these assignments could change but I will try to avoid that.
-(Update: The I2C library was changed, which required a pin change. SDA / SCL pins went from 4/5 to A4/A5.)
-Power pins are excluded. Some pins aren't used at this time.
+Power pins are excluded.
    
 Pin A4: SDA  
 Pin A5: SCL  
-Pin 10: VSYNC  
-_Pin 11: HSYNC (not used yet)_   
-Pin A0: Red channel of VGA output  
+Pin 10: VSYNC   
    
 # SCART RGB to VGA adapter
 If you want to build an adapter, here is some good inspiration: https://shmups.system11.org/viewtopic.php?f=6&t=35423
