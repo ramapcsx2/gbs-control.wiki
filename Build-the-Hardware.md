@@ -30,7 +30,7 @@ Pin 10: VSYNC
    
 # ESP8266 (offers Web based control panel)
 Installation is similar to the Arduino setup. For these boards, I recommend using the 5V supply input.   
-![](https://i.imgur.com/T1QYggn.png)
+![](https://i.imgur.com/E6B0zJ2.png)
 The VSYNC cable has to be connected to one of the 3 available spots on the GBS board (see "Connect VSYNC" section).   
 
 # SCART RGB to VGA adapter
