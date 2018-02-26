@@ -3,7 +3,7 @@
 Gbs-control runs on any one of currently 3 available microcontroller platforms.   
 They are Arduino, ESP8266 and ESP32.   
 Arduino was developed first and offers basic functionality, using an Uno or Pro Micro, for example.   
-ESP8266 and ESP32 extend on that, offering a web browser based user interface (web ui).
+ESP8266 and ESP32 extend on that, offering a web browser based user interface (web ui).   
 I recommend the ESP8266 platform. It offers the web ui and is more stable than the ESP32, simply because the SDK is more mature.
 ESP8266 boards can be found on Ebay for about $5. "Wemos D1" boards work well.
 
