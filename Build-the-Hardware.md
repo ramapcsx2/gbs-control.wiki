@@ -46,16 +46,12 @@ If you want to build an adapter, here is some good inspiration: https://shmups.s
 
 The ArcadeForge Sync Strike is a solution that will work, if you don't want to build an adapter yourself.   
 http://arcadeforge.net/Scaler-and-Strike-Devices/Sync-Strike::15.html?language=en   
-But beware, I've had a report that a Sync Strike didn't have a series resistor after the LM1881.    
-This will cause it to feed close to 5V into a 3.3V device.   
-Please check if yours has at least a 470 Ohm (or more) resistor in series between LM1881 and the Sync input into the GBS.   
-A multimeter set to DC voltage measurement should not show above ~3V between Sync in and ground.   
-Please see the Sync topic for more information.   
 
 # Sync
-I recommend that you use a properly built sync stripper to extract and amplify the various forms of RGBS sync.   
+I recommend using a sync stripper to extract and amplify the various forms of RGBS sync.   
 Unfortunately, quite a few guides show an LM1881 circuit that is missing components.   
-Please ensure your circuit has a 75 Ohm to ground (termination) resistor on the sync input, as well as a 470 Ohm series (attenuation) resistor on the sync output.
+Please ensure your circuit has a 75 Ohm to ground (termination) resistor on the LM1881 video input, as well as a 470 Ohm series (attenuation) resistor on the sync output.   
+(The output resistor can be a little lower or higher, as long as it's there.)
 User viletim explains it perfectly:   
 https://shmups.system11.org/viewtopic.php?f=6&t=55948&p=1153713#p1153713   
 https://shmups.system11.org/viewtopic.php?p=1153077#p1153077
