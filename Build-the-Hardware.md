@@ -24,11 +24,10 @@ Power up your Arduino. You should get a picture after a few seconds. If you don'
 
 # Connect VSYNC and DebugPin
 To enable automatic image position and timing adjustment, the Arduino needs to know some timings.
-Choose one of the 3 possible VSYNC points and solder a wire to Arduino pin 10.
+Choose one of the 3 possible VSYNC points and solder a wire to Arduino input 10.
+Then carefully solder a pin or a direct wire from the pictured DebugPin to Arduino input 11.
 # VSYNC
 ![](https://i.imgur.com/Jd7VGTo.jpg)
-
-Carefully solder a pin or a direct wire from the pictured pin to Arduino pin 11
 # DebugPin
 ![](https://i.imgur.com/fPAhQPF.png)
 
