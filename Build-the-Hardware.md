@@ -22,10 +22,15 @@ This setup doesn't require soldering.
 Power up the GBS alone. There will be no picture now, confirming that the onboard processor is disabled.
 Power up your Arduino. You should get a picture after a few seconds. If you don't, head over to Troubleshooting.
 
-# Connect VSYNC
+# Connect VSYNC and DebugPin
 To enable automatic image position and timing adjustment, the Arduino needs to know some timings.
-At this time, only the VSYNC output signal is required. Choose one of the 3 alternatives and solder a wire to Arduino pin 10.
+Choose one of the 3 possible VSYNC points and solder a wire to Arduino pin 10.
+# VSYNC
 ![](https://i.imgur.com/Jd7VGTo.jpg)
+
+Carefully solder a pin or a direct wire from the pictured pin to Arduino pin 11
+# DebugPin
+![](https://i.imgur.com/fPAhQPF.png)
 
 # Arduino pin assignment
 Note that these assignments could change but I will try to avoid that.
