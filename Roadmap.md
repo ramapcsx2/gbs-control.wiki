@@ -11,3 +11,18 @@ That will improve readability, reduce code size and prevent bugs.
 
 ## more robust web server, possibly delivering a nicer control site
 The web server should be asynchronous, as not to tie up time needed for regular operation.
+
+# odds and ends
+
+Wow, the ESP8266 WiFi connection issues are weird.
+Stabilizing the power supply, using short wires, fiddling with delay() and yield(), nothing brought better signal stability.
+
+But while doing some testing, I switched my source from NTSC to PAL.   
+That instantly brought the signal back and pings came through regularly.
+
+Very long story short:
+The 5725 internal PLL can hover at just around a frequency that just so happens to disturb the WiFi signal!
+It's such a small range though, changing the PLL divider just a little fixes it.
+I wonder what the chances were to hit that exact frequency, but here we are.
+
+Fix would be to change the PLL divider from 2133 to 2143.
