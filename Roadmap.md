@@ -1,6 +1,6 @@
 # short term
 
-## remove the need for a separate vsync-in pin
+## ~~remove the need for a separate vsync-in pin~~ done.
 The debug pin can be configured to output either the incoming or the outgoing vsync pulses.
 We can save one GPIO here and potentially make the system even more robust, because then both measurements will be electrically similar, since they'll be from the same source.
 
@@ -25,4 +25,6 @@ The 5725 internal PLL can hover at just around a frequency that just so happens 
 It's such a small range though, changing the PLL divider just a little fixes it.
 I wonder what the chances were to hit that exact frequency, but here we are.
 
-Fix would be to change the PLL divider from 2133 to 2143.
+Quick Fixes: 
+* Change the PLL divider a little
+* Change the router WiFi channel (switching to channel 6 or 11 helps in my case)
