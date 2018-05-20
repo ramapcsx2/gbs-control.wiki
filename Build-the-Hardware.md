@@ -4,8 +4,8 @@ Gbs-control runs on any one of currently 3 available microcontroller platforms.
 They are Arduino, ESP8266 and ESP32.   
 Arduino was developed first and offers basic functionality, using an Uno or Pro Micro, for example.   
 ESP8266 and ESP32 extend on that, offering a web browser based user interface (web ui).   
-I recommend the ESP8266 platform. It offers the web ui and is more stable than the ESP32, simply because the SDK is more mature.
-ESP8266 boards can be found on Ebay for about $5. "Wemos D1" boards work well.
+I recommend the ESP8266 platform. It offers the web ui and is more stable than the ESP32, simply because the SDK is more mature.   
+ESP8266 boards can be found on Ebay for about $5. "Wemos D1" boards work well.   
 Whichever board you choose, it will be called the "MCU board" or just "MCU" from here on.
 
 # Common tasks
@@ -15,16 +15,16 @@ Whichever board you choose, it will be called the "MCU board" or just "MCU" from
 # Basic Install
 The most basic installation requires the MCU, a bit of cabling and a jumper for disabling the onboard processor.
 The MCU can be powered by:
-- a development PC USB port   
-- using the same power supply that powers the GBS > into the Arduino "Vin"   
-- using the GBS regulated Vcc (3.3V) > into the MCU boards "5V" input   
-(Most Arduinos work fine with the lower voltage, ESP8266 and ESP32 boards require 3.3V anyway.)
+- a development PC USB port
+- using the same power supply that powers the GBS > into the Arduino "Vin"
+- using the GBS regulated Vcc (3.3V) > into the MCU boards "5V" input
+(Most Arduinos work fine with the lower voltage, ESP8266 and ESP32 boards require 3.3V anyway.)   
 
-- Connect the MCU boards ground to a convenient ground point on the GBS. Make sure the connection is solid.
-- Connect the 2 I2C bus wires (SDA, SCL).
-Arduino: SDA to pin A4, SCL to pin A5
-ESP8266: (NodeMCU) SDA to D2, SCL to D1 | (Wemos D1) SDA to D14, SCL to D15
-ESP32:   ToDo (use the default SDA, SCL pins for your board)
+Connect the MCU boards ground to a convenient ground point on the GBS. Make sure the connection is solid.
+Connect the 2 I2C bus wires (SDA, SCL).
+- Arduino: SDA to pin A4, SCL to pin A5
+- ESP8266: (NodeMCU) SDA to D2, SCL to D1 | (Wemos D1) SDA to D14, SCL to D15
+- ESP32:   ToDo (use the default SDA, SCL pins for your board)
 
 ![](https://i.imgur.com/RKoUvR3.jpg)
 
