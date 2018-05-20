@@ -25,7 +25,7 @@ Connect the two I2C bus wires (SDA, SCL).
 - Arduino: SDA to pin A4, SCL to pin A5
 - ESP8266: NodeMCU: SDA to D2, SCL to D1 | Wemos D1: SDA to D14, SCL to D15
 - ESP32:   ToDo (use the default SDA, SCL pins for your board)
-
+![](https://i.imgur.com/XuhynwY.png)
 ![](https://i.imgur.com/RKoUvR3.jpg)
 
 # Connect DebugPin
@@ -35,8 +35,6 @@ Carefully solder a wire from the pictured DebugPin to:
 - ESP8266 > pin D6 
 - ESP32 >   pin D26
 
-# GBS Pinout
-![](https://i.imgur.com/XuhynwY.png)
 # DebugPin
 ![](https://i.imgur.com/fPAhQPF.png)
    
