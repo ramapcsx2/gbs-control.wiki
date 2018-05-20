@@ -38,7 +38,7 @@ Carefully solder a wire from the pictured DebugPin to:
 # DebugPin
 ![](https://i.imgur.com/fPAhQPF.png)
    
-# ESP8266 (offers Web based control panel)
+# ESP8266
 For these boards, I recommend using the Vin (supply) input.   
 The supply will be shared between GBS board and ESP8266. It can range from 5V to 10V.   
 ![](https://i.imgur.com/E6B0zJ2.png)
