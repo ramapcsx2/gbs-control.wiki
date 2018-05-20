@@ -39,10 +39,10 @@ Carefully solder a wire from the pictured DebugPin to:
 ![](https://i.imgur.com/fPAhQPF.png)
    
 # ESP8266 (offers Web based control panel)
-Installation is similar to the Arduino setup. For these boards, I recommend using the VIN (supply) input.   
+For these boards, I recommend using the Vin (supply) input.   
 The supply will be shared between GBS board and ESP8266. It can range from 5V to 10V.   
 ![](https://i.imgur.com/E6B0zJ2.png)
-The VSYNC cable has to be connected to one of the 3 available spots on the GBS board (see "Connect VSYNC" section).   
+Please ignore the VSync connection. It isn't required anymore.
 
 # SCART RGB to VGA adapter
 If you want to build an adapter, here is some good inspiration: https://shmups.system11.org/viewtopic.php?f=6&t=35423
@@ -72,4 +72,4 @@ Make sure the GBS Sync-in has the earlier mentioned ~100 Ohm resistor to ground 
 - ~100 Ohm resistor to ground on Sync-in is installed?
 
 The Arduino IDE serial monitor shows debug information at 115200 baud.
-If your MCU (ESP32, ESP8266 or any Arduino) is connected to a computer via USB, you can access this to find out more about the issue.
+If your MCU is connected to a computer via USB, you can access this to find out more about the issue.
