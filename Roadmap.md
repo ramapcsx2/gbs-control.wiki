@@ -28,5 +28,6 @@ I wonder what the chances were to hit that exact frequency, but here we are.
 Quick Fixes: 
 * Change the PLL divider a little
 * Change the router WiFi channel (switching to channel 6 or 11 helps in my case)   
+
 Better Fix:
 * Solder a short wire to the PCB antenna, wrap it around the scaler heatsink
