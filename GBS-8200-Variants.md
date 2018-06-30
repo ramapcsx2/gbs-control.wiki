@@ -10,7 +10,7 @@ The chosen SMD capacitor on these boards has far too little capacitance (120nF m
 Same LDO oscillation problem, but here it is limited to setups that use a power supply of > 5.0V.   
 I get wild oscillation at 7.6V from a common PSOne supply.   
 The same C11 removal fix works here as well.   
-![](https://ianstedman.files.wordpress.com/2014/12/gbs-8220-v3-medium.jpg) 
+![](https://ianstedman.files.wordpress.com/2014/12/gbs-8220-v3-medium.jpg)   
 These variants also use a special video driver for the VGA output.   
 The driver IC has a charge pump that it uses to generate negative voltage.   
 This would be a useful feature for driving YPbPr signals, but here they just seem to dump the current onto the ground plane (from what I can tell at least).   
