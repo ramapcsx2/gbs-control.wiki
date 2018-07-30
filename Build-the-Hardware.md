@@ -25,7 +25,6 @@ Connect the two I2C bus wires (SDA, SCL).
 - Arduino: SDA to pin A4, SCL to pin A5
 - ESP8266: NodeMCU: SDA to D2, SCL to D1 | Wemos D1: SDA to D14, SCL to D15
 ![](https://i.imgur.com/XuhynwY.png)
-![](https://i.imgur.com/RKoUvR3.jpg)
 
 # Connect DebugPin
 To enable automatic image position and timing adjustment, the MCU needs to know some timings.
