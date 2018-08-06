@@ -1,12 +1,14 @@
 ## GBS-control hardware guide (wip)
 # Intro   
-Gbs-control runs on any of currently 2 available microcontroller platforms.   
-They are Arduino and ESP8266.   
-Arduino was developed first and offers basic functionality, using an Uno or Pro Micro, for example.   
+Gbs-control runs on either the Arduino or the ESP8266 microcontroller platforms.   
+   
+The Arduino version was developed first and offers basic functionality.  
 ESP8266 extends on that, offering a web browser based user interface (web ui).   
-I recommend the ESP8266 platform for its web ui.   
+I recommend the ESP8266 platform for its web ui and more ample resources.   
+   
 ESP8266 boards can be found on Ebay for about $5. "Wemos D1" boards work well.   
-Whichever board you choose, it will be called the "MCU board" or just "MCU" from here on.
+Whichever board you choose, it will be called the "MCU board" or just "MCU" from here on.   
+
 
 # Common tasks
 - Clone / download the gbs-control software, load it in the Arduino IDE and program your MCU.
