@@ -22,7 +22,7 @@ The MCU can be powered by:
 - using the GBS regulated Vcc (3.3V) > into the MCU boards "5V" input
 (Most Arduinos work fine with the lower voltage, ESP8266 boards require 3.3V anyway.)   
 
-Connect the MCU boards ground to a convenient ground point on the GBS.
+Connect the MCU board's ground to a convenient ground point on the GBS.   
 Connect the two I2C bus wires (SDA, SCL).
 - Arduino: SDA to pin A4, SCL to pin A5
 - ESP8266: NodeMCU: SDA to D2, SCL to D1 | Wemos D1: SDA to D14, SCL to D15
@@ -50,8 +50,8 @@ The ArcadeForge Sync Strike is a solution that will work, if you don't want to b
 http://arcadeforge.net/Scaler-and-Strike-Devices/Sync-Strike::15.html?language=en   
 
 # Sync
-Every GBS board requires at least one additional resistor on Sync-in to ground.
-That resistor should be from 75 to 150 Ohm, ideally 100 Ohm.
+Every GBS board requires an additional resistor on Sync-in to ground if you want to use the RGBS input.   
+The resistor value should be 100 Ohms.   
 Together with the factory resistor of 1000 Ohm, this brings the total resistance down to TV levels of 75 Ohm.
 
 I recommend using a sync stripper to extract and amplify the various forms of RGBS sync.   
