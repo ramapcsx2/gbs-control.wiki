@@ -50,18 +50,18 @@ The ArcadeForge Sync Strike is a solution that will work, if you don't want to b
 http://arcadeforge.net/Scaler-and-Strike-Devices/Sync-Strike::15.html?language=en   
 
 # Sync
-Every GBS board requires an additional resistor on Sync-in to ground if you want to use the RGBS input.   
-The resistor value should be 100 Ohms.   
-Together with the factory resistor of 1000 Ohm, this brings the total resistance down to TV levels of 75 Ohm.
+Every GBS board requires an additional 100 Ohm resistor on Sync-in to ground if you want to use the RGBS input.   
+Together with the factory resistor of 1000 Ohm, this brings the total resistance down to TV levels of 75 Ohm.   
+RGBS sources will now work, even if the sync is a Composite Video signal.   
 
-I recommend using a sync stripper to extract and amplify the various forms of RGBS sync.   
-Unfortunately, quite a few guides show an LM1881 circuit that is missing components.   
+For best results however, I recommend using a sync stripper to extract the various forms of RGBS sync.    
 Please ensure your circuit has a 75 Ohm to ground (termination) resistor on the LM1881 video input, as well as a 470 Ohm series (attenuation) resistor on the sync output.   
+
 User viletim shows a good LM1881 circuit here:   
 https://shmups.system11.org/viewtopic.php?f=6&t=55948&p=1153713#p1153713   
 https://shmups.system11.org/viewtopic.php?p=1153077#p1153077
 Build this circuit (sometimes this is already included in the RGB cable), and connect its sync out (from the 470 Ohm series resistor) to the GBS Sync-in. 
-Make sure the GBS Sync-in has the earlier mentioned ~100 Ohm resistor to ground as well.   
+Make sure the GBS Sync-in has the earlier mentioned 100 Ohm resistor to ground as well.   
 **Todo:** Draw up schematics that show all this
 
 # Troubleshooting
