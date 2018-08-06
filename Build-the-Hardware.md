@@ -59,7 +59,7 @@ Please ensure your circuit has a 75 Ohm to ground (termination) resistor on the 
 
 User viletim shows a good LM1881 circuit here:   
 https://shmups.system11.org/viewtopic.php?f=6&t=55948&p=1153713#p1153713   
-https://shmups.system11.org/viewtopic.php?p=1153077#p1153077
+https://shmups.system11.org/viewtopic.php?p=1153077#p1153077   
 Build this circuit (sometimes this is already included in the RGB cable), and connect its sync out (from the 470 Ohm series resistor) to the GBS Sync-in. 
 Make sure the GBS Sync-in has the earlier mentioned 100 Ohm resistor to ground as well.   
 **Todo:** Draw up schematics that show all this
@@ -69,6 +69,8 @@ Make sure the GBS Sync-in has the earlier mentioned 100 Ohm resistor to ground a
 - Are SDA / SCL reversed? It's safe to reverse them and try again.
 - Forgot to install the jumper on the GBS?
 - ~100 Ohm resistor to ground on Sync-in is installed?
+- using a sync stripper: Is the source voltage 5V (as required by the LM1881)?   
 
-The Arduino IDE serial monitor shows debug information at 115200 baud.
-If your MCU is connected to a computer via USB, you can access this to find out more about the issue.
+### Debugging Issues
+The Arduino IDE serial monitor shows debug information at 115200 baud.   
+If your MCU is connected to a computer via USB, you can access this to find out more about the issue.   
