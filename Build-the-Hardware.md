@@ -11,7 +11,10 @@ Note that ATmega328 support (Arduino Uno, etc) will be phased out soon. The proj
 
 
 # Software Setup (wip)
-- Clone / download the gbs-control software, load it in the Arduino IDE and program your MCU.
+- download / install the Arduino software (https://www.arduino.cc/en/Main/Software)
+- if using a Git client, checkout gbs-control (https://github.com/ramapcsx2/gbs-control.git)
+- (alternative: download the current master .zip (https://github.com/ramapcsx2/gbs-control/archive/master.zip))
+- start the Arduino IDE by opening gbs-control.ino
 
 # Basic Install
 The most basic installation requires the MCU, a bit of cabling and a jumper for disabling the onboard processor.
