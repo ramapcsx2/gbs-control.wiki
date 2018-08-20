@@ -10,9 +10,8 @@ ESP8266 boards can be found on Ebay for about $5. "Wemos D1" boards work well.
 Note that ATmega328 support (Arduino Uno, etc) will be phased out soon. The project has grown too big for it.   
 
 
-# Common tasks
+# Software Setup (wip)
 - Clone / download the gbs-control software, load it in the Arduino IDE and program your MCU.
-- Use a jumper to connect the 2 pins below the first programming port (see pictures)
 
 # Basic Install
 The most basic installation requires the MCU, a bit of cabling and a jumper for disabling the onboard processor.
@@ -27,7 +26,7 @@ Connect the two I2C bus wires (SDA, SCL).
 - Arduino: SDA to pin A4, SCL to pin A5
 - ESP8266: NodeMCU: SDA to D2, SCL to D1 | Wemos D1: SDA to D14, SCL to D15
 ![](https://i.imgur.com/XuhynwY.png)
-
+- Use a jumper to bridge the 2 pins below the first programming port (see pictures)
 # Connect DebugPin
 To enable automatic image position and timing adjustment, the MCU needs to know some timings.
 Carefully solder a wire from the pictured DebugPin to: 
