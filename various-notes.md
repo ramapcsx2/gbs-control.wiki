@@ -9,7 +9,7 @@ That will improve readability, reduce code size and prevent bugs.
 
 # long term
 
-## more robust web server, possibly delivering a nicer control site
+## ~~more robust web server, possibly delivering a nicer control site~~ done.
 The web server should be asynchronous, as not to tie up time needed for regular operation.
 
 # odds and ends
