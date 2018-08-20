@@ -1,4 +1,4 @@
-## GBS-control hardware guide (wip)
+## GBS-control hardware guide
 # Intro   
 Gbs-control runs on either the Arduino or the ESP8266 microcontroller platforms.   
    
@@ -6,8 +6,8 @@ The Arduino version was developed first and offers basic functionality.
 ESP8266 extends on that, offering a web browser based user interface (web ui).   
 I recommend the ESP8266 platform for its web ui and more ample resources.   
    
-ESP8266 boards can be found on Ebay for about $5. "Wemos D1" boards work well.   
-Whichever board you choose, it will be called the "MCU board" or just "MCU" from here on.   
+ESP8266 boards can be found on Ebay for about $5. "Wemos D1" boards work well.     
+Note that ATmega328 support (Arduino Uno, etc) will be phased out soon. The project has grown too big for it.   
 
 
 # Common tasks
