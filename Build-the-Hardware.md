@@ -28,12 +28,6 @@ Carefully solder a wire from the pictured DebugPin to:
 
 # DebugPin
 ![](https://i.imgur.com/fPAhQPF.png)
-   
-# ESP8266
-For these boards, I recommend using the Vin (supply) input.   
-The supply will be shared between GBS board and ESP8266. It can range from 5V to 10V.   
-![](https://i.imgur.com/E6B0zJ2.png)
-Please ignore the VSync connection. It isn't required anymore.
 
 # SCART RGB to VGA adapter
 If you want to build an adapter, here is some good inspiration: https://shmups.system11.org/viewtopic.php?f=6&t=35423
