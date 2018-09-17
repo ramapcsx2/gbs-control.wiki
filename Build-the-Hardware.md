@@ -1,33 +1,30 @@
 ## GBS-control hardware guide
 # Intro   
-Gbs-control runs on either the Arduino or the ESP8266 microcontroller platforms.   
+Gbs-control is a replacement controller / firmware for GBS8200 video scaler boards.   
+It runs on an ESP8266 microcontroller (MCU) and is programmed using the Arduino plattform.    
    
-The Arduino version was developed first and offers basic functionality.  
-ESP8266 extends on that, offering a web browser based user interface (web ui).   
-I recommend the ESP8266 platform for its web ui and more ample resources.   
-   
-ESP8266 boards can be found on Ebay for about $5. "Wemos D1" boards work well.     
-Note that ATmega328 support (Arduino Uno, etc) will be phased out soon. The project has grown too big for it.   
+GBS8200 upscalers can be found on Ebay, at prices around $20.   
+Ebay also has ESP8266 development boards for about $5. "Wemos D1" and NodeMCU work well.     
+(Please note that ATmega328 support (Arduino Uno, etc) will be phased out soon.)   
 
 # Basic Install
-The most basic installation requires the MCU, a bit of cabling and a jumper for disabling the onboard processor.
-The MCU can be powered by:
+The most basic installation involves the MCU, a bit of cabling and a jumper for disabling the onboard processor.
+Power for the MCU can be provided by:
 - a development PC USB port
 - using the same power supply that powers the GBS > into the MCU boards "Vin"
-- using the GBS regulated Vcc (3.3V) > into the MCU boards "5V" input
-(Most Arduinos work fine with the lower voltage, ESP8266 boards require 3.3V anyway.)   
+- using the GBS regulated Vcc (3.3V) > into the MCU boards "3.3V" input
 
 Connect the MCU board's ground to a convenient ground point on the GBS.   
 Connect the two I2C bus wires (SDA, SCL).
-- Arduino: SDA to pin A4, SCL to pin A5
-- ESP8266: NodeMCU: SDA to D2, SCL to D1 | Wemos D1: SDA to D14, SCL to D15
+- Wemos D1: SDA to D14, SCL to D15
+- NodeMCU: SDA to D2, SCL to D1
 ![](https://i.imgur.com/XuhynwY.png)
 - Use a jumper to bridge the 2 pins below the first programming port (see pictures)
 # Connect DebugPin
 To enable automatic image position and timing adjustment, the MCU needs to know some timings.
 Carefully solder a wire from the pictured DebugPin to: 
-- Arduino > pin 11 
-- ESP8266 > pin D6 
+- Wemos D1: pin D6
+- NodeMCU: pin D6
 
 # DebugPin
 ![](https://i.imgur.com/fPAhQPF.png)
