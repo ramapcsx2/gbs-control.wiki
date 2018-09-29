@@ -41,7 +41,8 @@ Together with the factory resistor of 1000 Ohm, this brings the total resistance
 RGBS sources will now work, even if the sync is a Composite Video signal.   
 
 For best results however, I recommend using a sync stripper to extract the various forms of RGBS sync.    
-Please ensure your circuit has a 75 Ohm to ground (termination) resistor on the LM1881 video input, as well as a 470 Ohm series (attenuation) resistor on the sync output.   
+Please ensure your circuit has a ~~75 Ohm to ground (termination) resistor on the LM1881 video input, as well as~~ a 470 Ohm series (attenuation) resistor on the sync output.   
+Revision: The 75 Ohm to ground resistor is not necessary. If you have one in your circuit, it is okay to remove it.   
 
 User viletim shows a good LM1881 circuit here:   
 https://shmups.system11.org/viewtopic.php?f=6&t=55948&p=1153713#p1153713   
