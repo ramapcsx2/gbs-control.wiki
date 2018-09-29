@@ -37,8 +37,10 @@ http://arcadeforge.net/Scaler-and-Strike-Devices/Sync-Strike::15.html?language=e
 
 # Sync
 Every GBS board requires an additional 100 Ohm resistor on Sync-in to ground if you want to use the RGBS input.   
-Together with the factory resistor of 1000 Ohm, this brings the total resistance down to TV levels of 75 Ohm.   
+Together with the factory resistor of 1000 Ohm, this brings the total resistance down close to TV levels of 75 Ohm.   
 RGBS sources will now work, even if the sync is a Composite Video signal.   
+Revision: The total resistance is closer to 100 Ohm with this extra resistor. This is intentional to leave more headroom.   
+
 
 For best results however, I recommend using a sync stripper to extract the various forms of RGBS sync.    
 Please ensure your circuit has a ~~75 Ohm to ground (termination) resistor on the LM1881 video input, as well as~~ a 470 Ohm series (attenuation) resistor on the sync output.   
