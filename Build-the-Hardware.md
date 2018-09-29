@@ -49,8 +49,7 @@ Revision: The 75 Ohm to ground resistor is not necessary. If you have one in you
 User viletim shows a good LM1881 circuit here:   
 https://shmups.system11.org/viewtopic.php?f=6&t=55948&p=1153713#p1153713   
 https://shmups.system11.org/viewtopic.php?p=1153077#p1153077   
-Build this circuit (sometimes this is already included in the RGB cable), and connect its sync out (from the 470 Ohm series resistor) to the GBS Sync-in. 
-Make sure the GBS Sync-in has the earlier mentioned 100 Ohm resistor to ground as well.   
+Build this circuit (sometimes this is already included in the RGB cable), and connect its sync out (from the 470 Ohm series resistor) to the GBS Sync-in.   
 **Todo:** Draw up schematics that show all this
 
 # Troubleshooting
