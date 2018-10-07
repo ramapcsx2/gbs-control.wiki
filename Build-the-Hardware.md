@@ -35,22 +35,24 @@ If you want to build an adapter, here is some good inspiration: https://shmups.s
 The ArcadeForge Sync Strike is a solution that will work, if you don't want to build an adapter yourself.   
 http://arcadeforge.net/Scaler-and-Strike-Devices/Sync-Strike::15.html?language=en   
 
-# Sync
-Every GBS board requires an additional 100 Ohm resistor on Sync-in to ground if you want to use the RGBS input.   
-Together with the factory resistor of 1000 Ohm, this brings the total resistance down close to TV levels of 75 Ohm.   
-RGBS sources will now work, even if the sync is a Composite Video signal.   
-Revision: The total resistance is closer to 100 Ohm with this extra resistor. This is intentional to leave more headroom.   
+# Sync (no extra sync stripper)
+Every GBS board comes with ~500 Ohm termination on the sync input.   
+This termination is meant for VGA and most arcade boards. It is unfit for most other sources however.   
+If you want to use the RGBS input for regular TV level sources, the GBS requires one additional 100 Ohm resistor to ground on the sync input.   
+Together with the factory resistor of ~500 Ohm, this will bring the total termination close to TV levels of 75 Ohm.    
+Info: The total resistance is closer to 82 Ohm with this extra resistor. This is intentional, as it leaves more headroom.   
 
+# Sync (with sync stripper)
+For best results however, I recommend using a sync stripper, such as the LM1881, to extract the various forms of RGBS sync.    
+Please build your circuit so that it has a 75 Ohm to ground (termination) resistor on the LM1881 video input, as well as a 470 Ohm series (attenuation) resistor on the sync output.   
+The 75 Ohm input resistor is the required termination for the source.   
+The 470 Ohm series resistor on the CSync output of the LM1881 lowers the voltage to safe levels for the GBS.   
 
-For best results however, I recommend using a sync stripper to extract the various forms of RGBS sync.    
-Please ensure your circuit has a ~~75 Ohm to ground (termination) resistor on the LM1881 video input, as well as~~ a 470 Ohm series (attenuation) resistor on the sync output.   
-Revision: The 75 Ohm to ground resistor is not necessary. If you have one in your circuit, it is okay to remove it.   
+Your extracted CSync can now be connected to the "S" (sync input) pin of the GBS.   
 
 User viletim shows a good LM1881 circuit here:   
 https://shmups.system11.org/viewtopic.php?f=6&t=55948&p=1153713#p1153713   
 https://shmups.system11.org/viewtopic.php?p=1153077#p1153077   
-Build this circuit (sometimes this is already included in the RGB cable), and connect its sync out (from the 470 Ohm series resistor) to the GBS Sync-in.   
-**Todo:** Draw up schematics that show all this
 
 # Troubleshooting
 ### No Picture
