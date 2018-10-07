@@ -54,6 +54,14 @@ User viletim shows a good LM1881 circuit here:
 https://shmups.system11.org/viewtopic.php?f=6&t=55948&p=1153713#p1153713   
 https://shmups.system11.org/viewtopic.php?p=1153077#p1153077   
 
+Note that his circuit omits the Rset resistor and capacitor. This does work for CSync generation, but the VSync output will not work.   
+This is fine however, as we are only interested in the CSync.   
+
+Also note that the LM1881 requires 5V to operate, but that the GBS only makes 3.3V easily available.   
+5V for the LM1881 needs to be sourced elsewhere, from the GBS power input, for example.   
+I successfully tested the sync stripper at just 3.3V, with the output 470 Ohm resistor removed.   
+This is not recommended though, and the LM1881 will have a hard time with some signals.   
+
 # Troubleshooting
 ### No Picture
 - Are SDA / SCL reversed? It's safe to reverse them and try again.
