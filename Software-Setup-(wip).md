@@ -1,15 +1,53 @@
-## basic setup
+## Arduino Software (tested with 1.8.7 and 1.9.0 beta)
+Download and install the arduino software (IDE), found at https://www.arduino.cc/en/Main/Software
 
-- download / install the Arduino software (https://www.arduino.cc/en/Main/Software)
+## ESP8266 board support for Arduino IDE
+In the Arduino IDE open the preferences dialog and enter the following URL as "Additional Boards Manger URL":
+http://arduino.esp8266.com/stable/package_esp8266com_index.json
+![Preferences](https://i.imgur.com/rFCvLxl.png)
+
+Go to "Tools" > "Board: <some board>" > "Boards Manager ...", search for "esp" and install the "esp8266 by ESP8266 Community" in version 2.4.2 (https://github.com/esp8266/Arduino):
+![Preferences](https://i.imgur.com/tQiEeKR.png)
+
+Now go to "Tools" > "Board: <some board>" and choose your ESP8266 board. If in doubt, use "LOLIN(WEMOS) D1 R2 & mini".   
+Set CPU frequency to 80 MHz, and Flash size to "4M (1M SPIFFS)" leave upload speed at 115200 (you could try to set it higher if it makes no problems).   
+Select the right COM port.  
+Leave "IwIP Variant" at "v2 Lower Memory".
+
+## Used Libraries
+Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
+- WebSockets by @Links2004 (tested with version 2.1.1)  
+  https://github.com/Links2004/arduinoWebSockets
+
+- (optional) ESP8266-ping by @bluemurder  
+  https://github.com/bluemurder/ESP8266-ping
+
+  
+## Get gbs-control, Compile and Upload
 - if using a Git client, checkout gbs-control (https://github.com/ramapcsx2/gbs-control.git)
 - (alternative: download the current master .zip (https://github.com/ramapcsx2/gbs-control/archive/master.zip))
 - start the Arduino IDE by opening gbs-control.ino
 
-## add ESP8266 support
+### Development Branch
+If you want to try out the latest versions, use the development branch instead:   
+https://github.com/ramapcsx2/gbs-control/archive/development.zip
 
-- navigate to tools > boards > board manager 
-- search for esp8266 and install the package (currently version 2.4.2)
+You should be able to build the software by choosing "Sketch" > "Verify / Compile" (or clicking the tick mark in the tool bar).
 
-## install libraries
+Please verify that you have connected the ESP board correctly to your computer via USB and that the correct COM port is chosen.
 
-- todo
+Now you should be able to upload the compiled sketch to the board via "Sketch" > "Upload" (hit "Ctrl + U" or by clicking the right arrow in the tool bar). This could take a while for the first compilation.
+
+## Connecting to your WiFi
+The next step is to connect the ESP8266 to your wifi. The project uses the great [WiFiManger library](https://github.com/tzapu/WiFiManager) to provide a captive portal.
+
+The steps are shown in detail here: https://github.com/tzapu/WiFiManager#how-it-works
+
+In short words:
+* Start up your ESP8266, the little LED on the module should come on.
+* The ESP8266 opens up a new WiFi Network with the name "gbscontrol".
+* Connect your PC or Smartphone to the Wifi and open any webpage, such as (example) gbscontrol.com.
+* The captive portal should intercept the request, and present you with the gbscontrol interface.
+* Scroll down to the bottom of the page and hit "Connect to WiFi Network"
+* Enter your home network SSID (name) and password.
+* The ESP8266 restarts and should be reachable via the name "gbscontrol" or IP (have a look at the debug output in the Arduino software).
