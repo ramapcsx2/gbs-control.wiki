@@ -51,3 +51,9 @@ In short words:
 * Scroll down to the bottom of the page and hit "Connect to WiFi Network"
 * Enter your home network SSID (name) and password.
 * The ESP8266 restarts and should be reachable via the name "gbscontrol" or IP (have a look at the debug output in the Arduino software).
+   
+That's it!   
+Head over to the other Wiki pages if you want further information.   
+
+This setup guide has been copied from @toblum and his nice McLighting project.   
+https://github.com/toblum/McLighting/   
