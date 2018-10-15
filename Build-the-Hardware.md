@@ -4,17 +4,19 @@ Gbs-control is a replacement controller / firmware for GBS8200 video scaler boar
 It runs on an ESP8266 microcontroller (MCU) and is programmed using the Arduino plattform.    
    
 GBS8200 upscalers can be found on Ebay, at prices around $20.   
-Ebay also has ESP8266 development boards for about $5. "Wemos D1" and NodeMCU work well.     
-(Please note that ATmega328 support (Arduino Uno, etc) will be phased out soon.)   
+Ebay also has ESP8266 development boards for about $5. "Wemos D1" and NodeMCU work well.   
+     
+Please note that ATmega328 support (Arduino Uno, etc) will be phased out soon, as their program memory got too small for this project.   
+The ESP8266 solves all the limitation issues, is in the same price range and even offers WiFi for configuring the scaler.   
 
 # Basic Install
-The most basic installation involves the MCU, a bit of cabling and a jumper for disabling the onboard processor.
+The installation requires the ESP8266 (MCU) board, GBS board, a bit of cabling and a jumper for disabling the onboard processor.
 Power for the MCU can be provided by:
 - a development PC USB port
-- using the same power supply that powers the GBS > into the MCU boards "Vin"
+- using the same power supply that powers the GBS > into the MCU boards "Vin" (recommended)
 - using the GBS regulated Vcc (3.3V) > into the MCU boards "3.3V" input
 
-Connect the MCU board's ground to a convenient ground point on the GBS.   
+Connect the MCU boards ground to a convenient ground point on the GBS.   
 Connect the two I2C bus wires (SDA, SCL).
 - Wemos D1: SDA to D14, SCL to D15
 - NodeMCU: SDA to D2, SCL to D1
