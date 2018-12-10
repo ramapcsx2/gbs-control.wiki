@@ -10,4 +10,6 @@ It is better to replace C33 and C35 with 1nF parts, thus allowing the SOG separa
 Due to the densely populated work area, good soldering equipment and a little experience is required.   
 For the capacitors, I recommend looking for 1nF SMD NP0 (or X7R) parts. Sizes of "0805" or "0603" will fit well.   
 
+![](https://i.imgur.com/hgpaVER.png)
+
 ![](https://i.imgur.com/S2jw69Q.jpg)
