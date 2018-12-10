@@ -5,4 +5,7 @@ The value for "C33" and "C35" should be 1nF (1000pF). Instead, the installed cap
 Due to the high capacitance, the SOG extraction circuit in the 5725 sees too much of any eventual video content, instead of just the synchronization pulses.   
 This leads to frequent short sync losses when the picture content changes rapidly, for example on a flashing screen.   
 
-The issue can be resolved by replacing C33 and C35 with correct value parts.
+Previously, it was recommended to use a Sync Stripper circuit to address the dropouts.   
+It is better to replace C33 and C35 with 1nF parts, thus allowing the SOG separation circuit to do the job it was designed to do.   
+Due to the densely populated work area, good soldering equipment and a little experience is required.   
+For the capacitors, I recommend looking for 1nF SMD NP0 (or X7R) parts. Sizes of "0805" or "0603" will fit well.   
