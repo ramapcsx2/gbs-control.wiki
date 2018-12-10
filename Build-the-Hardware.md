@@ -45,7 +45,7 @@ Together with the factory resistor of ~500 Ohm, this will bring the total termin
 Info: The total resistance is closer to 82 Ohm with this extra resistor. This is intentional, as it leaves more headroom.   
 
 # Sync (with sync stripper)
-For best results however, I recommend using a sync stripper, such as the LM1881, to extract the various forms of RGBS sync.    
+Better results can be obtained by using a sync stripper, such as the LM1881, that extract the various forms of RGBS sync.    
 Please build your circuit so that it has a 75 Ohm to ground (termination) resistor on the LM1881 video input, as well as a 470 Ohm series (attenuation) resistor on the sync output.   
 The 75 Ohm input resistor is the required termination for the source.   
 The 470 Ohm series resistor on the CSync output of the LM1881 lowers the voltage to safe levels for the GBS.   
@@ -63,6 +63,9 @@ Also note that the LM1881 requires 5V to operate, but that the GBS only makes 3.
 5V for the LM1881 needs to be sourced elsewhere, from the GBS power input, for example.   
 I successfully tested the sync stripper at just 3.3V, with the output 470 Ohm resistor removed.   
 This is not recommended though, and the LM1881 will have a hard time with some signals.   
+
+# Sync (best solution)   
+See <link>
 
 # Troubleshooting
 ### No Picture
