@@ -65,7 +65,7 @@ I successfully tested the sync stripper at just 3.3V, with the output 470 Ohm re
 This is not recommended though, and the LM1881 will have a hard time with some signals.   
 
 # Sync (best solution)   
-See <link>
+Please see [Sync on Green Capacitor Replacements](https://github.com/ramapcsx2/gbs-control/wiki/Sync-on-Green-Capacitor-Replacements)
 
 # Troubleshooting
 ### No Picture
