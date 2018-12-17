@@ -6,7 +6,7 @@ In the Arduino IDE open the preferences dialog and enter the following URL as "A
 http://arduino.esp8266.com/stable/package_esp8266com_index.json
 ![Preferences](https://i.imgur.com/rFCvLxl.png)
 
-Go to "Tools" > "Board: <some board>" > "Boards Manager ...", search for "esp" and install the "esp8266 by ESP8266 Community" in version 2.4.2 (https://github.com/esp8266/Arduino):
+Go to "Tools" > "Board: <some board>" > "Boards Manager ...", search for "esp" and install the "esp8266 by ESP8266 Community", version 2.5.0-beta2 (or newer) (https://github.com/esp8266/Arduino):
 ![Preferences](https://i.imgur.com/tQiEeKR.png)
 
 Now go to "Tools" > "Board: <some board>" and choose your ESP8266 board. If in doubt, use "LOLIN(WEMOS) D1 R2 & mini".   
