@@ -25,7 +25,7 @@ Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the foll
   
 ## Get gbs-control, Compile and Upload
 - if using a Git client, checkout gbs-control (https://github.com/ramapcsx2/gbs-control.git)
-- (alternative: download the current master .zip (https://github.com/ramapcsx2/gbs-control/archive/master.zip))
+- (alternative): download the current master .zip (https://github.com/ramapcsx2/gbs-control/archive/master.zip)
 - start the Arduino IDE by opening gbs-control.ino
 
 You should be able to build the software by choosing "Sketch" > "Verify / Compile" (or clicking the tick mark in the tool bar).
@@ -44,13 +44,13 @@ The next step is to connect the ESP8266 to your wifi. The project uses the great
 The steps are shown in detail here: https://github.com/tzapu/WiFiManager#how-it-works
 
 In short words:
-* Start up your ESP8266, the little LED on the module should come on.
-* The ESP8266 opens up a new WiFi Network with the name "gbscontrol".
-* Connect your PC or Smartphone to the Wifi and open any webpage, such as (example) gbscontrol.com.
-* The captive portal should intercept the request, and present you with the gbscontrol interface.
+* Start up your ESP8266, the LED on the module should come on
+* The ESP8266 opens up a new WiFi Network with the name "gbscontrol"
+* Connect your PC or Smartphone to the Wifi and open any webpage, such as (example) dd.de
+* The captive portal should intercept the request, and present you with the gbscontrol interface
 * Scroll down to the bottom of the page and hit "Connect to WiFi Network"
-* Enter your home network SSID (name) and password.
-* The ESP8266 restarts and should be reachable via the name "gbscontrol" or IP (have a look at the debug output in the Arduino software).
+* Enter your home network SSID (name) and password
+* The ESP8266 restarts and should be reachable via the name "gbscontrol" or IP (have a look at the debug output in the Arduino software)
    
 That's it!   
 Head over to the other Wiki pages if you want further information.   
