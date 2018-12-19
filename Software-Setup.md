@@ -55,9 +55,10 @@ In short words:
    - IP (have a look at the debug output in the Arduino software) 
    - the address "gbscontrol"
    - the address "gbscontrol.local" (requires mDNS support from your operating system)
+* Note: The ESP8266 remembers this network, so it will always try to connect to this network from now on (this can be cleared via Arduino IDE)
    
 That's it!   
 Head over to the other Wiki pages if you want further information.   
 
-This setup guide has been copied from @toblum and his nice McLighting project.   
+This setup guide has been lifted with permission from @toblum and his nice McLighting project ;)   
 https://github.com/toblum/McLighting/   
