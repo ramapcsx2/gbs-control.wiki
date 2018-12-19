@@ -28,15 +28,15 @@ Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the foll
 - (alternative: download the current master .zip (https://github.com/ramapcsx2/gbs-control/archive/master.zip))
 - start the Arduino IDE by opening gbs-control.ino
 
-### Development Branch
-If you want to try out the latest versions, use the development branch instead:   
-https://github.com/ramapcsx2/gbs-control/archive/development.zip
-
 You should be able to build the software by choosing "Sketch" > "Verify / Compile" (or clicking the tick mark in the tool bar).
 
 Please verify that you have connected the ESP board correctly to your computer via USB and that the correct COM port is chosen.
 
-Now you should be able to upload the compiled sketch to the board via "Sketch" > "Upload" (hit "Ctrl + U" or by clicking the right arrow in the tool bar). This could take a while for the first compilation.
+Now you should be able to upload the compiled sketch to the board via "Sketch" > "Upload" (hit "Ctrl + U" or by clicking the right arrow in the tool bar). This could take a while for the first compilation.   
+
+### Development Branch
+If you want to try out the latest versions, use the development branch instead:   
+https://github.com/ramapcsx2/gbs-control/archive/development.zip
 
 ## Connecting to your WiFi
 The next step is to connect the ESP8266 to your wifi. The project uses the great [WiFiManger library](https://github.com/tzapu/WiFiManager) to provide a captive portal.
