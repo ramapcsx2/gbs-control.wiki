@@ -6,8 +6,8 @@ In the Arduino IDE open the preferences dialog and enter the following URL as "A
 http://arduino.esp8266.com/stable/package_esp8266com_index.json
 ![Preferences](https://i.imgur.com/rFCvLxl.png)
 
-Go to "Tools" > "Board: <some board>" > "Boards Manager ...", search for "esp" and install the "esp8266 by ESP8266 Community", version 2.5.0-beta2 (or newer) (https://github.com/esp8266/Arduino):
-![Preferences](https://i.imgur.com/tQiEeKR.png)
+Go to "Tools" > "Board: <some board>" > "Boards Manager ...", search for "esp" and install "esp8266 by ESP8266 Community", version 2.5.0-beta2 (or newer) (https://github.com/esp8266/Arduino):
+![Preferences](https://i.imgur.com/NZ6zymA.png)
 
 Now go to "Tools" > "Board: <some board>" and choose your ESP8266 board. If in doubt, use "LOLIN(WEMOS) D1 R2 & mini".   
 Set CPU frequency to 80 MHz, and Flash size to "4M (1M SPIFFS)" leave upload speed at 115200 (you could try to set it higher if it makes no problems).   
