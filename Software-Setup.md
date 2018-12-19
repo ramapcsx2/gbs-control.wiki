@@ -48,9 +48,13 @@ In short words:
 * The ESP8266 opens up a new WiFi Network with the name "gbscontrol"
 * Connect your PC or Smartphone to the Wifi and open any webpage, such as (example) dd.de
 * The captive portal should intercept the request, and present you with the gbscontrol interface
+* (The web interface is fully working now. If you don't want to connect to your home network, you can stop here.)
 * Scroll down to the bottom of the page and hit "Connect to WiFi Network"
 * Enter your home network SSID (name) and password
-* The ESP8266 restarts and should be reachable via the name "gbscontrol" or IP (have a look at the debug output in the Arduino software)
+* The ESP8266 restarts and will be reachable via:
+** IP (have a look at the debug output in the Arduino software) 
+** the address "gbscontrol"
+** the address "gbscontrol.local" (requires mDNS support from your operating system)
    
 That's it!   
 Head over to the other Wiki pages if you want further information.   
