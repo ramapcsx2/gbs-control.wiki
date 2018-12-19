@@ -52,9 +52,9 @@ In short words:
 * Scroll down to the bottom of the page and hit "Connect to WiFi Network"
 * Enter your home network SSID (name) and password
 * The ESP8266 restarts and will be reachable via:
-             *  IP (have a look at the debug output in the Arduino software) 
-             *  the address "gbscontrol"
-             *  the address "gbscontrol.local" (requires mDNS support from your operating system)
+   - IP (have a look at the debug output in the Arduino software) 
+   - the address "gbscontrol"
+   - the address "gbscontrol.local" (requires mDNS support from your operating system)
    
 That's it!   
 Head over to the other Wiki pages if you want further information.   
