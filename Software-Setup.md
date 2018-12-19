@@ -9,10 +9,12 @@ http://arduino.esp8266.com/stable/package_esp8266com_index.json
 Go to "Tools" > "Board: <some board>" > "Boards Manager ...", search for "esp" and install "esp8266 by ESP8266 Community", version 2.5.0-beta2 (or newer) (https://github.com/esp8266/Arduino):
 ![Preferences](https://i.imgur.com/NZ6zymA.png)
 
-Now go to "Tools" > "Board: <some board>" and choose your ESP8266 board. If in doubt, use "LOLIN(WEMOS) D1 R2 & mini".   
-Set CPU frequency to 80 MHz, and Flash size to "4M (1M SPIFFS)" leave upload speed at 115200 (you could try to set it higher if it makes no problems).   
-Select the right COM port.  
-Leave "IwIP Variant" at "v2 Lower Memory".
+Now go to "Tools" > "Board: <some board>" and choose your ESP8266 board.    
+If you aren't sure which board you have, select "LOLIN(WEMOS) D1 R2 & mini".   
+Set CPU frequency to 80 MHz and Flash size to "4M (1M SPIFFS)", leave upload speed at 115200 (you can try to set it higher, if it doesn't cause connection problems).   
+Plug your board into a free USB port on your PC.   
+Select the detected COM port in the Arduino IDE.   
+Set the "IwIP Variant" to "v2 Lower Memory".
 
 ## Used Libraries
 Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
