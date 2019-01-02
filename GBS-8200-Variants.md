@@ -16,3 +16,5 @@ The driver IC has a charge pump that it uses to generate negative voltage.
 This would be a useful feature for driving YPbPr signals, but here they just seem to dump the current onto the ground plane (from what I can tell at least).   
 That charge pump is generating noise however, and since no ferrite bead is used at location R58, a noise pattern easily develops in the image.   
 With a bead installed and some extra SMD capacitors, the image is fine again.   
+
+![](https://i.imgur.com/UiSPbwW.jpg)
