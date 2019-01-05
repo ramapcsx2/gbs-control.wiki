@@ -14,8 +14,8 @@ If you aren't sure which board you have, select "LOLIN(WEMOS) D1 R2 & mini".
 Set CPU frequency to 80 MHz and Flash size to "4M (1M SPIFFS)", leave upload speed at 115200 (you can try to set it higher, if it doesn't cause connection problems).   
 Set the "IwIP Variant" to "v2 Lower Memory".   
 Plug your board into a free USB port on your PC.   
-Select the detected COM port in the Arduino IDE.   
-## ESP8266 IDE Settings
+Select the detected COM port in the Arduino IDE.
+### ESP8266 IDE Settings
 ![ESP8266 IDE Settings](https://i.imgur.com/nJXqrx4.png)
 
 ## Used Libraries
