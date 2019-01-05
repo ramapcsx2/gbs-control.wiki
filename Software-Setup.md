@@ -1,7 +1,7 @@
 ## Arduino Software (tested with 1.8.7 and 1.9.0 beta)
 Download and install the arduino software (IDE), found at https://www.arduino.cc/en/Main/Software
 
-## ESP8266 board support for Arduino IDE
+## ESP8266 support for Arduino IDE
 In the Arduino IDE open the preferences dialog and enter the following URL as "Additional Boards Manger URL":
 http://arduino.esp8266.com/stable/package_esp8266com_index.json
 ![Preferences](https://i.imgur.com/rFCvLxl.png)
@@ -15,7 +15,8 @@ Set CPU frequency to 80 MHz and Flash size to "4M (1M SPIFFS)", leave upload spe
 Set the "IwIP Variant" to "v2 Lower Memory".   
 Plug your board into a free USB port on your PC.   
 Select the detected COM port in the Arduino IDE.   
-![Board Settings](https://i.imgur.com/nJXqrx4.png)
+## ESP8266 IDE Settings
+![ESP8266 IDE Settings](https://i.imgur.com/nJXqrx4.png)
 
 ## Used Libraries
 Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
