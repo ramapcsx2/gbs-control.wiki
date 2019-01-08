@@ -14,10 +14,10 @@ This page lists all of the known modifications which people have attempted on th
 |Remove R32 | | | | Fixes termination |
 |Remove all three pots |O |O | O| [Fixes Color levels](https://github.com/ramapcsx2/gbs-control/wiki/RGB-Potentiometers) |
 |Replace C33 and C35 with 1nf (1000pf) caps| !|! |! | [Fixes Sync lines (bye bye sync stripper!)](https://github.com/ramapcsx2/gbs-control/wiki/Sync-on-Green-Capacitor-Replacements) |
-|Replace R34 with 75ohm resistor | | | | Fix termination |
+|Replace R34 with 75ohm resistor | | | | Fixes termination |
 |Replace L1 L2 L3 with 220R 100v ferrite beads | | | | |
 |Replace R58 with ferrite bead | | | | |
-|Replace C11 with 16V, 22uF tantalum bead cap | X | O | X | Ok on 8200 vIII, otherwise remove c11 |
+|Replace C11 with 16V, 22uF tantalum bead cap | X | O | X | Ok on 8200 v3 boards, otherwise remove c11 |
 |Add 10uf tantalum cap on LDO input | | | | |
 |Add 22uf tantalum cap on LDO output | | | | |
 |Add 22uf ceramic caps under stock electrolytic caps (x7) C3 C4 C5 C6 C7 C65 C66 | | | | Decoupling?? |
