@@ -15,7 +15,7 @@ This page lists all of the known modifications which people have attempted on th
 |Remove the 3 RGB potentiometers, replace with direct link |O |O | O| [Fixes Color levels](https://github.com/ramapcsx2/gbs-control/wiki/RGB-Potentiometers) |
 |Replace R34 with 75 Ohm resistor | | | | Alternative 75 Ohm (total) termination, permanent |
 |Replace L1 L2 L3 with 220R 100v ferrite beads | | | | |
-|Replace R58 with ferrite bead | | | | |
+|Replace R58 with 120 Ohm ferrite bead | O | X | X | Only applicable on the first board revision with 2 outputs |
 |Replace C11 with 16V, 22uF tantalum bead cap | X | O | X | Ok on 8200 v3 boards, otherwise remove c11 |
 |Add 10uf tantalum cap on LDO input | | | | |
 |Add 22uf tantalum cap on LDO output | | | | |
