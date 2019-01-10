@@ -19,6 +19,5 @@ This page lists all of the known modifications which people have attempted on th
 |Replace C11 with 16V, 22uF tantalum bead cap | O | O | O | Alternative to removing C11 |
 |Add 10uf / 22uf ceramic caps in parallel to stock electrolytic caps (x4) C23 C41 C42 C48 | O | O | O | Provide local charge reservoir to help power supply bypassing. Can reduce noise in the image |
 |Add 100n cap between R59 and R58 | O | X | X | Decouple charge pump. Necessary if you install the 120 Ohm bead |
-|Foil tape over digital signal lines | O | O | O | This was fixed in software (SDRAM delays) |
-|Add wire to ground on component input shielding| O | O | O | |
+|Foil tape over digital signal lines | X | X | X | This was fixed in software (SDRAM delays) |
 |Add a Sync Stripper circuit to RGBs input | O | O | O | Only needed if you don't replace C33 & C35 |
