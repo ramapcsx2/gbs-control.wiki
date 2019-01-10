@@ -12,10 +12,10 @@ This page lists all of the known modifications which people have attempted on th
 |Add 100ohm resistor across sync and ground for RGBs input | ! | ! | ! | Corrects sync level for 75 Ohm sources |
 |Replace C33 and C35 with 1nf (1000pf) caps| !|! |! | [Fixes Sync lines (bye bye sync stripper!)](https://github.com/ramapcsx2/gbs-control/wiki/Sync-on-Green-Capacitor-Replacements) |
 |Remove C11 | O | O | O | [Removes noise from image](https://github.com/ramapcsx2/gbs-control/wiki/GBS-8200-Variants) |
+|Replace C11 with 16V, 22uF tantalum bead cap | O | O | O | Alternative to removing C11 |
 |Remove the 3 RGB potentiometers, replace with direct link |O |O | O| [Fixes Color levels](https://github.com/ramapcsx2/gbs-control/wiki/RGB-Potentiometers) |
 |Replace R34 with 75 Ohm resistor | O | O | O | Alternative 75 Ohm (total) termination, permanent |
 |Replace L1 L2 L3 with 220R 100v ferrite beads | X | X | X | Not recommended until testing has concluded |
-|Replace C11 with 16V, 22uF tantalum bead cap | O | O | O | Alternative to removing C11 |
 |Add 10uf / 22uf ceramic caps in parallel to stock electrolytic caps (x4) C23 C41 C42 C48 | O | O | O | Provide local charge reservoir to help power supply bypassing. Can reduce noise in the image |
 |Replace R58 with 120 Ohm ferrite bead | O | X | X | Only applicable on the first board revision with 2 outputs |
 |Add 100n cap between R59 and R58 | O | X | X | Decouple charge pump. Necessary if you install the 120 Ohm bead |
