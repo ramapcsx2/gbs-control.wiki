@@ -8,7 +8,7 @@ This page lists all of the known modifications which people have attempted on th
 
 |Mod Description | _GBS8220_|_GBS8200_ |_GBS8200(2017)_| Effect/Issue Fixed by Mod |
 |----------------|----------|---------|---------------|---------------------------|
-|Jump debug pins | ! | ! | ! | Puts board into debug mode for GBSC |
+|Install jumper on "P8" | ! | ! | ! | Deactivates original control processor, required for GBSC |
 |Add 100ohm resistor across sync and ground for RGBs input | ! | ! | ! | Corrects sync level for 75 Ohm sources |
 |Replace C33 and C35 with 1nf (1000pf) caps| !|! |! | [Fixes Sync lines (bye bye sync stripper!)](https://github.com/ramapcsx2/gbs-control/wiki/Sync-on-Green-Capacitor-Replacements) |
 |Remove C11 | O | O | O | [Removes noise from image](https://github.com/ramapcsx2/gbs-control/wiki/GBS-8200-Variants) |
