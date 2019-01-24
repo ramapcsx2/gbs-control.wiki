@@ -47,9 +47,10 @@ The next step is to connect the ESP8266 to your wifi. The project uses the [Pers
 
 * Start up your ESP8266, the LED on the module should come on
 * The ESP8266 opens up a new WiFi Network with the name "gbscontrol"
-* Connect your PC or Smartphone to the Wifi (default password:'qqqqqqqq')
+* Connect your PC or Smartphone to the Wifi (default password: 'qqqqqqqq')
 * Open gbscontrol.local in any browser
 * (The web interface is fully usable now. If you don't want to connect to your home network, you can stop here.)
+
 * Scroll down to the bottom of the page and hit "Connect to WiFi Network"
 * Enter your home network SSID (name) and password
 * The ESP8266 restarts and will be reachable via:
