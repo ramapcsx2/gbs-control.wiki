@@ -43,23 +43,20 @@ If you want to try out the latest versions, use the development branch instead:
 https://github.com/ramapcsx2/gbs-control/archive/development.zip
 
 ## Connecting to your WiFi
-The next step is to connect the ESP8266 to your wifi. The project uses the great [WiFiManger library](https://github.com/tzapu/WiFiManager) to provide a captive portal.
+The next step is to connect the ESP8266 to your wifi. The project uses the [PersWiFiManager library](https://github.com/r-downing/PersWiFiManager).
 
-The steps are shown in detail here: https://github.com/tzapu/WiFiManager#how-it-works
-
-In short words:
 * Start up your ESP8266, the LED on the module should come on
 * The ESP8266 opens up a new WiFi Network with the name "gbscontrol"
-* Connect your PC or Smartphone to the Wifi and open any webpage, such as (example) dd.de
-* The captive portal should intercept the request, and present you with the gbscontrol interface
-* (The web interface is fully working now. If you don't want to connect to your home network, you can stop here.)
+* Connect your PC or Smartphone to the Wifi (default password:'qqqqqqqq')
+* Open gbscontrol.local in any browser
+* (The web interface is fully usable now. If you don't want to connect to your home network, you can stop here.)
 * Scroll down to the bottom of the page and hit "Connect to WiFi Network"
 * Enter your home network SSID (name) and password
 * The ESP8266 restarts and will be reachable via:
    - IP (have a look at the debug output in the Arduino software) 
-   - the address "gbscontrol"
-   - the address "gbscontrol.local" (requires mDNS support from your operating system)
-* Note: The ESP8266 remembers this network, so it will always try to connect to this network from now on (this can be cleared via Arduino IDE)
+   - the address "gbscontrol.local" (requires mDNS support from the operating system, sometimes the router provides support)
+* Note1: If the ESP8266 was just flashed, it cannot reset by itself. Please reset it manually.
+* Note2: The ESP8266 remembers this network, so it will always try to connect to this network first (this can be cleared via Arduino IDE). If it can't connect, it will revert to AP mode.
    
 That's it!   
 Head over to the other Wiki pages if you want further information.   
