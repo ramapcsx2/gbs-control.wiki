@@ -30,6 +30,7 @@ Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the foll
 ## Get gbs-control, Compile and Upload
 - if using a Git client, checkout gbs-control (https://github.com/ramapcsx2/gbs-control.git)
 - (alternative): download the current master .zip (https://github.com/ramapcsx2/gbs-control/archive/master.zip)
+Extract the zip archive. If necessary, rename the folder to "gbs-control" (removing "-master").
 - start the Arduino IDE by opening gbs-control.ino
 
 You should be able to build the software by choosing "Sketch" > "Verify / Compile" (or clicking the tick mark in the tool bar).
