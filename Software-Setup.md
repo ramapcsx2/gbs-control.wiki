@@ -44,7 +44,7 @@ If you want to try out the latest versions, use the development branch instead:
 https://github.com/ramapcsx2/gbs-control/archive/development.zip
 
 ## Connecting to your WiFi
-The next step is to connect the ESP8266 to your wifi. The project uses the [PersWiFiManager library](https://github.com/r-downing/PersWiFiManager).
+The next (optional) step is to connect the ESP8266 to your wifi. The project uses the [PersWiFiManager library](https://github.com/r-downing/PersWiFiManager).
 
 * Start up your ESP8266, the LED on the module should come on
 * The ESP8266 opens up a new WiFi Network with the name "gbscontrol"
