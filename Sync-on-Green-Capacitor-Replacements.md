@@ -1,3 +1,10 @@
+**Important update!**   
+This modification is not required anymore.   
+The software now uses an undocumented clamping level bit to work well with the default capacitors.   
+As such, it isn't recommended to do this modification.   
+This page is for documentation only now.   
+**End notice**
+
 Sync pulses for RGBS and Component Video sources are AC coupled to the TV5725 scaler IC.   
 The GBS8200 board designs (all variants I know of) don't follow the TV5725 datasheet for these "SOG" coupling capacitors.   
 The value for "C33" and "C35" should be 1nF (1000pF). Instead, the installed capacitors have a value of 100nF.   
