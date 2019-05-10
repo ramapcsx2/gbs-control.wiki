@@ -10,7 +10,7 @@ This page lists all of the known modifications which people have attempted on th
 |----------------|----------|---------|---------------|---------------------------|
 |Install jumper on "P8" | ! | ! | ! | Deactivates original control processor, required for GBSC |
 |Add 100ohm resistor across sync and ground for RGBs input | ! | ! | ! | Corrects sync level for 75 Ohm sources (such as game consoles) |
-|Replace C33 and C35 with 1nf (1000pf) SMD capacitors (0605/0805 50V C0G)| !|! |! | [Fixes Sync lines (bye bye sync stripper!)](https://github.com/ramapcsx2/gbs-control/wiki/Sync-on-Green-Capacitor-Replacements) |
+|Replace C33 and C35 with 1nf (1000pf) SMD capacitors (0605/0805 50V C0G)| X|X |X | [Depreciated Sync fix](https://github.com/ramapcsx2/gbs-control/wiki/Sync-on-Green-Capacitor-Replacements) |
 |Remove C11 | O | O | O | [Removes noise from image](https://github.com/ramapcsx2/gbs-control/wiki/GBS-8200-Variants) |
 |Replace C11 with 16V, 22uF tantalum bead cap | O | O | O | Alternative to removing C11 |
 |Remove the 3 RGB potentiometers, replace with direct link |O |O | O| [Fixes Color levels](https://github.com/ramapcsx2/gbs-control/wiki/RGB-Potentiometers) |
