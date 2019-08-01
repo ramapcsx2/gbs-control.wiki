@@ -1,6 +1,6 @@
 # Yellow Button "V5.0" or "2017"
 Those newer GBS-8200 boards have an LDO oscillation problem.   
-It will still work but there will be a lot of noise in the picture.   
+It works, but there will be a lot of noise in the picture.   
 The easy fix is to remove one SMD capacitor, circled in red.   
 (A better fix would be to replace this capacitor with an electrolytic of 22uF to 47uF.)   
 ![](https://i.imgur.com/XWDD0Ss.jpg ) 
