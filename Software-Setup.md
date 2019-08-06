@@ -38,7 +38,7 @@ Now you should be able to upload the compiled sketch to the board via "Sketch" >
 
 
 ## Connecting to your WiFi
-The next (optional) step is to connect the ESP8266 to your wifi. The project uses the [PersWiFiManager library](https://github.com/r-downing/PersWiFiManager).
+The next (optional) step is to connect the ESP8266 to your wifi. 
 
 * Start up your ESP8266, the LED on the module should come on
 * The ESP8266 opens up a new WiFi Network with the name "gbscontrol"
