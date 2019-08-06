@@ -41,7 +41,7 @@ http://arcadeforge.net/Scaler-and-Strike-Devices/Sync-Strike::15.html?language=e
 # Sync (no extra sync stripper)
 Every GBS board comes with ~500 Ohm termination on the sync input.   
 This termination is meant for VGA and most arcade boards. It is unfit for most other sources however.   
-If you want to use the RGBS input for regular TV level sources, the GBS requires one additional 100 Ohm resistor to ground on the sync input.   
+If you want to use the RGBS input for regular TV level sources (game consoles), the GBS requires one additional 100 Ohm resistor to ground on the sync input.   
 Together with the factory resistor of ~500 Ohm, this will bring the total termination close to TV levels of 75 Ohm.    
 Info: The total resistance is closer to 82 Ohm with this extra resistor. This is intentional, as it leaves more headroom.   
 
@@ -64,9 +64,6 @@ Also note that the LM1881 requires 5V to operate, but that the GBS only makes 3.
 5V for the LM1881 needs to be sourced elsewhere, from the GBS power input, for example.   
 I successfully tested the sync stripper at just 3.3V, with the output 470 Ohm resistor removed.   
 This is not recommended though, and the LM1881 will have a hard time with some signals.   
-
-# Sync (best solution)   
-Please see [Sync on Green Capacitor Replacements](https://github.com/ramapcsx2/gbs-control/wiki/Sync-on-Green-Capacitor-Replacements)
 
 # Troubleshooting
 ### No Picture
