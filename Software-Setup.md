@@ -20,9 +20,6 @@ Select the detected COM port in the Arduino IDE.
 
 ## Used Libraries
 Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
-- WebSockets by @Links2004 (tested with version 2.1.1)  
-  https://github.com/Links2004/arduinoWebSockets
-
 - (optional) ESP8266-ping by @bluemurder  
   https://github.com/bluemurder/ESP8266-ping
 
