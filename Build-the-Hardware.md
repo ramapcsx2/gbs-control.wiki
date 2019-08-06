@@ -6,8 +6,9 @@ It runs on an ESP8266 microcontroller (MCU) and is programmed using the Arduino 
 GBS8200 upscalers can be found on Ebay, at prices around $20.   
 Ebay also has ESP8266 development boards for about $5. "Wemos D1" and NodeMCU work well.   
      
-Please note that ATmega328 support (Arduino Uno, etc) will be phased out soon, as their program memory got too small for this project.   
-The ESP8266 solves all the limitation issues, is in the same price range and even offers WiFi for configuring the scaler.   
+Please note that ATmega328 support (Arduino Uno, etc) has been phased out.   
+Their program memory got too small for this project.   
+An ESP8266 solves all the limitation issues, is in the same price range and even offers WiFi for configuring the scaler.   
 
 # Basic Install
 The installation requires the ESP8266 (MCU) board, GBS board, a bit of cabling and a jumper for disabling the onboard processor.
