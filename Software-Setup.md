@@ -1,4 +1,4 @@
-## Arduino Software (tested with 1.8.7 and 1.9.0 beta)
+## Arduino Software (tested with 1.8.9 and 1.9.0 beta)
 Download and install the arduino software (IDE), found at https://www.arduino.cc/en/Main/Software
 
 ## ESP8266 support for Arduino IDE
@@ -6,7 +6,7 @@ In the Arduino IDE open the preferences dialog and enter the following URL as "A
 http://arduino.esp8266.com/stable/package_esp8266com_index.json
 ![Preferences](https://i.imgur.com/rFCvLxl.png)
 
-Go to "Tools" > "Board: <some board>" > "Boards Manager ...", search for "esp" and install "esp8266 by ESP8266 Community", version 2.5.0-beta2 (or newer) (https://github.com/esp8266/Arduino):
+Go to "Tools" > "Board: <some board>" > "Boards Manager ...", search for "esp" and install "esp8266 by ESP8266 Community", version 2.5.2 (or newer) (https://github.com/esp8266/Arduino):
 ![Preferences](https://i.imgur.com/NZ6zymA.png)
 
 Now go to "Tools" > "Board: <some board>" and choose your ESP8266 board.    
@@ -42,12 +42,13 @@ The next (optional) step is to connect the ESP8266 to your wifi.
 
 * Start up your ESP8266, the LED on the module should come on
 * The ESP8266 opens up a new WiFi Network with the name "gbscontrol"
-* Connect your PC or Smartphone to the Wifi (default password: 'qqqqqqqq')
+* Connect your PC or Smartphone to the gbscontrol network (default password: 'qqqqqqqq')
 * Open gbscontrol.local in any browser
 * (The web interface is fully usable now. If you don't want to connect to your home network, you can stop here.)
 
-* Scroll down to the bottom of the page and hit "Connect to WiFi Network"
-* Enter your home network SSID (name) and password
+* Click on the System tab and then on "Connect to WiFi Network"
+* Enter your home network SSID (or scan for it) + password
+* Click "Connect"
 * The ESP8266 restarts and will be reachable via:
    - IP (have a look at the debug output in the Arduino software) 
    - the address "gbscontrol.local" (requires mDNS support from the operating system, sometimes the router provides support)
