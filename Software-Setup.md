@@ -24,7 +24,7 @@ Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the foll
   https://github.com/bluemurder/ESP8266-ping
 
   
-## Get gbs-control, Compile and Upload
+## Download gbs-control, Compile and Upload
 - if using a Git client, checkout gbs-control (https://github.com/ramapcsx2/gbs-control.git)
 - (alternative): download the current master .zip (https://github.com/ramapcsx2/gbs-control/archive/master.zip)
 Extract the zip archive. If necessary, rename the folder to "gbs-control" (removing "-master").
@@ -36,9 +36,6 @@ Please verify that you have connected the ESP board correctly to your computer v
 
 Now you should be able to upload the compiled sketch to the board via "Sketch" > "Upload" (hit "Ctrl + U" or by clicking the right arrow in the tool bar). This could take a while for the first compilation.   
 
-### Development Branch
-If you want to try out the latest versions, use the development branch instead:   
-https://github.com/ramapcsx2/gbs-control/archive/development.zip
 
 ## Connecting to your WiFi
 The next (optional) step is to connect the ESP8266 to your wifi. The project uses the [PersWiFiManager library](https://github.com/r-downing/PersWiFiManager).
