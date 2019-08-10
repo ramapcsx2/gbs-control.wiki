@@ -24,6 +24,7 @@ Download these 2 libraries from Github (green "Clone or download" button) and ex
 (On Windows: "Documents\Arduino\libraries" or full path: "C:\Users\rama\Documents\Arduino\libraries")   
 https://github.com/me-no-dev/ESPAsyncTCP   
 https://github.com/me-no-dev/ESPAsyncWebServer   
+![Libraries](https://i.imgur.com/BR2olsh.png)
 
 ### Optional Libraries
 Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
