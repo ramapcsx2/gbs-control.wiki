@@ -65,10 +65,9 @@ The next (optional) step is to connect the ESP8266 to your WiFi.
 * The ESP8266 restarts and will be reachable via:
    - IP (have a look at the debug output in the Arduino software)
    - address "http://gbscontrol.local" (requires mDNS support from the operating system, sometimes the router provides support)
-   - address "http://gbscontrol:80"
-   - address "gbscontrol"
+   - address "http://gbscontrol:80", "http://gbscontrol" or just "gbscontrol" 
 
-* Note2: The ESP8266 remembers this network, so it will always try to connect to this network first (this can be cleared via Arduino IDE). If it can't connect, it will revert to AP mode.
+Note: The ESP8266 remembers this network, so it will always try to connect to this network first (this can be cleared via Arduino IDE). If it can't connect, it will revert to AP mode.
    
 That's it!   
 Head over to the other Wiki pages if you want further information.   
