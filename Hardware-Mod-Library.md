@@ -11,7 +11,7 @@ Note that in most cases, gbscontrol will work without any of these modifications
 |----------------|----------|---------|---------------|---------------------------|
 |Add 100ohm resistor across sync and ground for RGBs input | ! | ! | ! | Corrects sync level for 75 Ohm sources (such as game consoles) |
 |Replace C33 and C35 with 1nf (1000pf) SMD capacitors (0605/0805 50V C0G)| X|X |X | [Deprecated Sync fix](https://github.com/ramapcsx2/gbs-control/wiki/Sync-on-Green-Capacitor-Replacements) |
-|Remove C11 | O | O | O | [Removes noise from image](https://github.com/ramapcsx2/gbs-control/wiki/GBS-8200-Variants) |
+|Remove C11 | O | O | O | [Stabilizes 1.8V LDO, removes noise from image](https://github.com/ramapcsx2/gbs-control/wiki/GBS-8200-Variants) |
 |Replace C11 with 22uF (6.3V to 16V) electrolytic cap | O | O | O | Alternative to removing C11 |
 |Remove the 3 RGB potentiometers, replace with direct link |O |O | O| [Fixes Color levels](https://github.com/ramapcsx2/gbs-control/wiki/RGB-Potentiometers) |
 |Replace R34 with 75 Ohm resistor | O | O | O | Alternative 75 Ohm (total) termination, permanent |
