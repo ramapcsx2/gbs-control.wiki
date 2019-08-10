@@ -1,8 +1,7 @@
 **Important update!**   
 This modification is not required anymore.   
-The software now uses an undocumented clamping level bit to work well with the default capacitors.   
-As such, it isn't recommended to do this modification.   
-This page is for documentation only now.   
+Gbscontrol now uses an undocumented clamping level bit to work well with the default capacitors.   
+It isn't necessary to do this modification anymore, but it can still help with some sources.   
 **End notice**
 
 Sync pulses for RGBS and Component Video sources are AC coupled to the TV5725 scaler IC.   
