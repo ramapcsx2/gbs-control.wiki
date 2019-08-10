@@ -57,7 +57,7 @@ Here is how you access this control panel in the default AP (Access Point) mode:
 The control panel should load.   
 
 ## Connecting to your WiFi
-The next (optional) step is to connect the ESP8266 to your WiFi.   
+The next (optional) step is to connect the ESP8266 to your home network.   
 
 * Click on the System tab and then on "Connect to WiFi Network"
 * Enter your home network SSID (you can scan for it) + password
