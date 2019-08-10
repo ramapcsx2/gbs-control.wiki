@@ -19,8 +19,15 @@ Select the detected COM port in the Arduino IDE.
 ![ESP8266 IDE Settings](https://i.imgur.com/nJXqrx4.png)
 
 ## Used Libraries
+### ESPAsyncTCP and ESPAsyncWebServer by me-no-dev   
+Download these 2 libraries from Github (green "Clone or download" button) and extract to Arduino libraries folder.   
+(On Windows: "Documents\Arduino\libraries" or full path: "C:\Users\rama\Documents\Arduino\libraries")   
+https://github.com/me-no-dev/ESPAsyncTCP   
+https://github.com/me-no-dev/ESPAsyncWebServer   
+
+### Optional Libraries
 Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
-- (optional) ESP8266-ping by @bluemurder  
+- ESP8266-ping by @bluemurder  
   https://github.com/bluemurder/ESP8266-ping
 
   
