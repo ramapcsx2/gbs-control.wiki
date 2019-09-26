@@ -1,4 +1,3 @@
-## GBS-control hardware guide
 # Intro   
 Gbs-control is a replacement controller and firmware for GBS8200 upscaler boards.   
 It runs on the popular ESP8266 microcontroller and is developed using the Arduino plattform.    
