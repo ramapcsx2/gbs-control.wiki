@@ -1,23 +1,20 @@
 ## GBS-control hardware guide
 # Intro   
-Gbs-control is a replacement controller / firmware for GBS8200 video scaler boards.   
-It runs on an ESP8266 microcontroller (MCU) and is programmed using the Arduino plattform.    
+Gbs-control is a replacement controller and firmware for GBS8200 upscaler boards.   
+It runs on the popular ESP8266 microcontroller and is developed using the Arduino plattform.    
    
-GBS8200 upscalers can be found on Ebay, at prices around $20.   
-Ebay also has ESP8266 development boards for about $5. "Wemos D1" and NodeMCU work well.   
-     
-Please note that ATmega328 support (Arduino Uno, etc) has been phased out.   
-Their program memory got too small for this project.   
-An ESP8266 solves all the limitation issues, is in the same price range and even offers WiFi for configuring the scaler.   
+GBS8200 upscalers can be bought on Ebay, at prices around $20.   
+Ebay also has ESP8266 microcontroller boards for about $5.   
+The ones called "Wemos D1" and NodeMCU work well and are recommended.   
 
 # Basic Install
-The installation requires the ESP8266 (MCU) board, GBS board, a bit of cabling and a jumper for disabling the onboard processor.
-Power for the MCU can be provided by:
-- a development PC USB port
+The installation requires the GBS upscaler, an ESP8266 board, a bit of cabling and a method (wire link, jumper) for disabling the onboard processor.
+Power for the ESP8266 can be provided by, for example:
 - using the same power supply that powers the GBS > into the MCU boards "Vin" (recommended)
-- using the GBS regulated Vcc (3.3V) > into the MCU boards "3.3V" input
+- using the GBS regulated Vcc (3.3V) > into the MCU boards "3.3V" input (not recommended)
+- a development PC USB port (not recommended)
 
-Connect the MCU boards ground to a convenient ground point on the GBS.   
+Connect the ESP8266 boards ground to a convenient ground point on the GBS.   
 Connect the two I2C bus wires (SDA, SCL).
 - Wemos D1: SDA to D14, SCL to D15
 - NodeMCU: SDA to D2, SCL to D1
