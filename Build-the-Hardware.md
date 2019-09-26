@@ -22,8 +22,7 @@ Connect the two I2C bus wires (SDA, SCL).
 # Connect DebugPin
 To enable automatic image position and timing adjustment, the MCU needs to know some timings.
 Carefully solder a wire from the pictured DebugPin to: 
-- Wemos D1: pin D6
-- NodeMCU: pin D6
+- Wemos D1 / NodeMCU pin D6
    
 
 # Troubleshooting
