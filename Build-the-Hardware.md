@@ -26,9 +26,6 @@ Carefully solder a wire from the pictured DebugPin to:
 - Wemos D1: pin D6
 - NodeMCU: pin D6
 
-# DebugPin
-![](https://i.imgur.com/fPAhQPF.png)
-
 # SCART RGB to VGA adapter
 If you want to build an adapter, here is some good inspiration: https://shmups.system11.org/viewtopic.php?f=6&t=35423
 
