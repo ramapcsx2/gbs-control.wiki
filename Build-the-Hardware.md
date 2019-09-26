@@ -7,7 +7,7 @@ Ebay also has ESP8266 microcontroller boards for about $5.
 The ones called "Wemos D1" and NodeMCU work well and are recommended.   
 
 # Basic Install
-The installation requires the GBS upscaler, an ESP8266 board, a bit of cabling and a method (wire link, jumper) for disabling the onboard processor.
+You need the GBS upscaler, an ESP8266 board, a bit of cabling and a method (wire link, jumper) for disabling the onboard processor.
 Power for the ESP8266 can be provided by, for example:
 - using the same power supply that powers the GBS > into the MCU boards "Vin" (recommended)
 - using the GBS regulated Vcc (3.3V) > into the MCU boards "3.3V" input (not recommended)
