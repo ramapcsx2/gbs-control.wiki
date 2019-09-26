@@ -29,10 +29,11 @@ Carefully solder a wire from the pictured DebugPin to:
 # Troubleshooting
 ### No Picture
 - Are SDA / SCL reversed? It's safe to reverse them and try again.
-- Forgot to install the jumper on the GBS?
+- The debug pin does not have to be connected for gbscontrol to work.
+- Forgot to install the jumper that disables the GBS original controller?
 - ~100 Ohm resistor to ground on Sync-in is installed?
-- using a sync stripper: Is the source voltage 5V (as required by the LM1881)?   
+- when using a sync stripper: Is the LM1881 source voltage 5V?   
 
 ### Debugging Issues
 The Arduino IDE serial monitor shows debug information at 115200 baud.   
-If your MCU is connected to a computer via USB, you can access this to find out more about the issue.   
+If your ESP8266 is connected to a computer via USB, you can access this serial monitor to find out more about the issue.   
