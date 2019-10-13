@@ -17,7 +17,7 @@ Connect the ESP8266 boards ground to a convenient ground point on the GBS.
 Connect the two I2C bus wires (SDA, SCL).
 - Wemos D1: SDA to D14, SCL to D15
 - NodeMCU: SDA to D2, SCL to D1
-![](https://i.imgur.com/XuhynwY.png)
+![](https://i.imgur.com/TvSAQuX.png)
 - Use a jumper to bridge the 2 pins below the first programming port (see pictures)
 # Connect DebugPin
 To enable automatic image position and timing adjustment, the MCU needs to know some timings.
