@@ -25,7 +25,8 @@ ESP8266 boards do not have standardized pin names, but they follow some naming r
 # Connect DebugPin
 To enable automatic image position and timing adjustment, the ESP8266 needs to measure some timings.
 Carefully solder a wire from the pictured DebugPin to: 
-- Wemos D1 / NodeMCU pin D6
+- Wemos D1 / NodeMCU pin "D6"
+- some boards label this pin "D12" or "MISO"
    
 # Software setup
 Next, the ESP8266 needs to be programmed. Head over to the [software setup](https://github.com/ramapcsx2/gbs-control/wiki/Software-Setup) page.
