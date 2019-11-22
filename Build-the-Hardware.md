@@ -23,7 +23,7 @@ ESP8266 boards do not have standardized pin names, but they follow some naming r
 ![](https://i.imgur.com/TvSAQuX.png)
 - Use a jumper to bridge the 2 pins below the first programming port (see picture above)
 # Connect DebugPin
-To enable automatic image position and timing adjustment, the MCU needs to know some timings.
+To enable automatic image position and timing adjustment, the ESP8266 needs to measure some timings.
 Carefully solder a wire from the pictured DebugPin to: 
 - Wemos D1 / NodeMCU pin D6
    
