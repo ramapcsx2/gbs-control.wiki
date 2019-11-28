@@ -14,7 +14,7 @@ Note that in most cases, gbscontrol will work without any of these modifications
 |Replace C33 and C35 with 1nf (1000pf) SMD capacitors (0605/0805 50V C0G)| X|X |X | [Deprecated Sync fix](https://github.com/ramapcsx2/gbs-control/wiki/Sync-on-Green-Capacitor-Replacements) |
 |Remove C11 | O | O | O | [Stabilizes 1.8V LDO, removes noise from image](https://github.com/ramapcsx2/gbs-control/wiki/GBS-8200-Variants) |
 |Replace C11 with 22uF (6.3V to 16V) electrolytic cap | O | O | O | Alternative to removing C11 |
-|Remove the 3 RGB potentiometers, replace with direct link |O |O | O| [Fixes Color levels](https://github.com/ramapcsx2/gbs-control/wiki/RGB-Potentiometers) |
+|Remove the 3 RGB potentiometers, replace with direct link |O |O | O| [Improves Colors](https://github.com/ramapcsx2/gbs-control/wiki/RGB-Potentiometers) |
 |Replace L1 L2 L3 with 220R 100v ferrite beads | X | X | X | Not recommended until testing has concluded |
 |Add 10uf / 22uf ceramic SMD capacitors in parallel to stock ones (x4) C23, C41(alternative: C43), C42, C48 | O | O | O | [Provide local charge reservoir to help power supply bypassing. Can reduce noise in the image](https://github.com/ramapcsx2/gbs-control/wiki/Power-supply-bypass-capacitors) |
 |Replace R58 with 120 Ohm ferrite bead | O | X | X | Only applicable on the first board revision with 2 outputs |
