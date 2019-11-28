@@ -20,4 +20,4 @@ Note that in most cases, gbscontrol will work without any of these modifications
 |Replace R58 with 120 Ohm ferrite bead | O | X | X | Only applicable on the first board revision with 2 outputs |
 |Add 100n cap between R59 and R58 | O | X | X | Decouple charge pump. Necessary if you install the 120 Ohm bead |
 |Foil tape over digital signal lines | X | X | X | This was fixed in software (SDRAM delays) |
-|Add a Sync Stripper circuit to RGBs input | O | O | O | Only needed if you don't replace C33 & C35 |
+|Add a Sync Stripper circuit to RGBs input | O | O | O | Only needed if sync never quite stable |
