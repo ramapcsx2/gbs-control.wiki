@@ -29,3 +29,8 @@ I've copied them here, so that arcade machine users are aware of what to look ou
 > - Potentiometers: Better than having fixed values but same as above since you don't know for sure what you're doing. Having nice colors on your TV doesn't mean that you aren't flooding your AV equipment protection diodes, if they have any. This solution will mostly kill your AV (TV, scaler) as well in the long run. To me it's an avoid at all cost as well. (exemple: the RetroElectronik Pro gamer)
 >
 > - Impedance matching: very high impedance, video-bandwidth amplifiers/buffers ARE NECESSARY to prevent RGB distorsion and provide a steady impedance match for 75 ohms AV inputs. Same with the sync but it needs to be buffered, attenuated and impedance matched as well. This is the only way to go. (exemple: the current HAS 3.1 (almost impossible to get), the future Sentinel and the open-source DIY Thibaut Varènes design)
+
+A small reiteration regarding the "RetroElectronik Pro" as referenced above  - By user @cglmrfreeman
+>I was using gbs-control directly with the RetroElectronik Pro Supergun and had a lot of noise in the black areas, as well as dark rolling waves across the screen when used with an HDMI converter. These flaws didn't appear using a VGA CRT monitor but I decided to do some testing anyway. Attaching the harness from the GBS unit directly to a JAMMA fingerboard resulted in significant improvements and no noise that I could make out.
+>
+>As the above states, there was no video standard for arcade boards, and JAMMA is nice, but if you can bypass your supergun, such as/specifically the RetroElectronik Pro, and connect directly into the GBS, I highly recommend that route.
