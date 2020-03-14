@@ -1,13 +1,13 @@
 # Intro   
-Gbs-control is a replacement controller and firmware for GBS8200 upscaler boards.   
-It runs on the popular ESP8266 microcontroller and is developed using the Arduino plattform.    
+Gbs-control is a replacement firmware for GBS8200 upscaler boards.   
+It runs on the popular ESP8266 microcontroller and uses the Arduino plattform.    
    
 GBS8200 upscalers can be bought on Ebay, at prices around $20.   
-Ebay also has ESP8266 microcontroller boards for about $5.   
-The ones called "Wemos D1" and NodeMCU work well and are recommended.   
+Ebay also has ESP8266 microcontroller boards for about $4.   
+The ones called "Wemos D1" or "NodeMCU" work well and are recommended.   
 
 # Basic Install
-You need the GBS upscaler, an ESP8266 board, a bit of cabling and a method (wire link, jumper) for disabling the onboard processor.
+You need the GBS upscaler, an ESP8266 board, a bit of cabling and a jumper or wire link for disabling the onboard processor, so that the ESP8266 can take over.   
 Power for the ESP8266 can be provided by, for example:
 - using the power supply that powers the GBS > into the ESP8266 boards "Vin" (recommended)
 - using the GBS regulated Vcc (3.3V) > into the ESP8266 boards "3.3V" input (not recommended)
