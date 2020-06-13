@@ -14,4 +14,4 @@ Alternatively one use the output side (right) of R10 for SCL and R37 for SDA.  A
 
 To test the clock generator is working, open the GBS Control web gui.  Go to Preferences and scroll down to Activate FrameTime lock.  Press on the FrameTime Lock button and the console will read “Active FrameTime Lock not necessary with external clock gen installed”.  Video output should be pristine as always.  
 
-![Closeup of installed clock gen to GBS8200](https://imgur.com/bAtlD6A)
+![Closeup of installed clock gen to GBS8200](https://i.imgur.com/bAtlD6Ah.jpg)
