@@ -12,6 +12,6 @@ The Myson Controller (MTV230) is connected via
 This can be achieved by soldering directly to each controller IC leg as shown.  
 Alternatively one use the output side (right) of R10 for SCL and R37 for SDA.  Add strain relief or fixation. 
 
-To test the clock generator is working, open the GBS Control web gui.  Go to Preferences and scroll down to Activate FrameTime lock.  Press on the FrameTime Lock button and the console will read “Active FrameTime Lock not necessary with external clock gen installed”.  Video output should be pristine and free of horizontal tearing.  
+To test the clock generator is working, open the GBS Control web gui.  Go to Preferences and scroll down to Activate FrameTime lock.  Press on the FrameTime Lock button and the console will read “Active FrameTime Lock not necessary with external clock gen installed”.  Video output should be pristine and free of horizontal tearing when high output resolution presets are used.  
 
 ![Closeup of installed clock gen to GBS8200](https://i.imgur.com/bAtlD6Ah.jpg)
