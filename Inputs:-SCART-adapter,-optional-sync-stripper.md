@@ -8,7 +8,7 @@ http://arcadeforge.net/Scaler-and-Strike-Devices/Sync-Strike::15.html?language=e
 Every GBS board comes with ~500 kOhm termination on the sync input.   
 This termination is meant for VGA and most arcade boards. It is unfit for most other sources however.   
 If you want to use the RGBS input for regular TV level sources (game consoles), the GBS requires one additional 100 Ohm resistor to ground on the sync input.   
-Together with the factory resistor of ~500 kOhm, this will bring the total termination close to TV levels of 75 Ohm. Note that by default the GBS board only accepts CSync; For converting RGBS video signals that use Sync-on-Luma, Sync-on-Composite and others, see below.
+Together with the factory resistor of ~500 kOhm, this will bring the total termination close to TV levels of 75 Ohm. Note that by default the GBS board was only designed to accept CSync and it may have trouble with other types of sync; For converting RGBS video signals that use Sync-on-Luma, Sync-on-Composite and others, see below.
 
 Also note that total resistance is closer to 82 Ohm with this extra resistor. This is intentional, as it leaves more headroom.   
 
