@@ -9,7 +9,7 @@ The ones called "Wemos D1" or "NodeMCU" work well and are recommended.
 # Basic Install
 You need the GBS upscaler, an ESP8266 board, a bit of cabling and a jumper or wire link for disabling the onboard processor, so that the ESP8266 can take over.   
 Power for the ESP8266 can be provided by, for example:
-- using the power supply that powers the GBS > into the ESP8266 boards "Vin" (recommended)
+- using the power supply that powers the GBS > into the ESP8266 boards "Vin" (recommended, white connector next to power input)
 - using the GBS regulated Vcc (3.3V) > into the ESP8266 boards "3.3V" input (not recommended, but photo below shows this)
 
 Connect the ESP8266 board ground to a convenient ground point on the GBS.   
