@@ -7,11 +7,13 @@ With the scaler board oriented with text facing you, the left side of either C47
 For powering the clock gen, solder a wire from the positive side of either C47 or C48 to the unlabelled capacitor shown on the clock gen board.  It is most likely a filtering capacitor for the clock’s LDO 3.3v output.  Again I have used AWG30 Kynar wire and clear varnish for fixation to the PCB. 
 
 The Myson Controller (MTV230) is connected via 
-- Pin 15 (P3.0/Rxd/HSCL) to Si5351 SCL 
-- Pin 16 (P3.1/Txd/HSDA) to Si5351 SDA
+- Pin 25 (P1.0) to Si5351 SCL 
+- Pin 26 (P1.1) to Si5351 SDA
 
 This can be achieved by soldering directly to each controller IC leg as shown.  
 Alternatively one use the output side (right) of **R10 for SCL** and **R37 for SDA**.  Add strain relief or fixation. 
+
+You can solder these wires directly to the same SDA/SCL lines on the ESP8266 too.
 
 To test the clock generator is working, open the GBS Control web gui.  Go to Preferences and scroll down to Activate FrameTime lock.  Press on the FrameTime Lock button and the console will read “Active FrameTime Lock not necessary with external clock gen installed”.  Video output should be pristine and free of horizontal tearing when high output resolution presets are used.  
 
