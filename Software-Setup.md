@@ -63,7 +63,8 @@ The next step is to connect the ESP8266 to your home network.
 * Click on the System tab and then on "Connect to WiFi Network"
 * Enter your home network SSID (you can scan for it) + password
 * Click "Connect"
-* The ESP8266 restarts and will be reachable via:
+* The ESP8266 restarts now, so you will see an error page on your device. This is okay!
+* Wait for about a minute, then the web UI will be reachable in your local network via:
    - IP (have a look at the debug output in the Arduino software)
    - address "http://gbscontrol.local" (requires mDNS support from the operating system, sometimes the router provides support)
    - address "http://gbscontrol:80", "http://gbscontrol" or just "gbscontrol" 
