@@ -1,0 +1,1 @@
+Tip: Before every push do a `npm run build` to be sure bin files are updated to the latest.
