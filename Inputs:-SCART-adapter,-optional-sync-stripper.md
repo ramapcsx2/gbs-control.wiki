@@ -10,7 +10,7 @@ Every GBS board comes with ~500 Ohm termination on the sync input. This terminat
 Csync from consoles should be fine without additional termination but the input may not behave well with other kinds of sync.
 
 
-If you want to use the RGBS input for regular video-level sync sources, the GBS requires one additional 100 Ohm resistor to ground on the sync input.<br>Together with the ~500 Ohm factory resistor, this will bring the total termination closer to TV levels (75 Ohms).
+If you want to use the RGBS input for regular video-level sync sources, the GBS requires one additional 100 Ohm resistor connected to ground on the sync input.<br>Together with the ~500 Ohm factory resistor, this will bring the total termination closer to TV levels (75 Ohms).
 
 # Using a Sync Stripper
 Compatibility with Sync-on-Composite or Sync-on-Luma can be improved by using a sync stripper, such as the LM1881.   
