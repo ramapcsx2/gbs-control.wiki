@@ -4,28 +4,30 @@ If you want to build an adapter, here is some good inspiration: https://shmups.s
 The ArcadeForge Sync Strike is a solution that will work, if you don't want to build an adapter yourself.   
 http://arcadeforge.net/Scaler-and-Strike-Devices/Sync-Strike::15.html?language=en   
 
-# Sync (no extra sync stripper)
-Every GBS board comes with ~500 Ohm termination on the sync input.   
-This termination is meant for (PC) VGA and most arcade boards. It is unfit for most other sources however.   
-If you want to use the RGBS input for regular TV level sources (game consoles), the GBS requires one additional 100 Ohm resistor to ground on the sync input.   
-Together with the factory resistor of ~500 Ohm, this will bring the total termination close to TV levels of 75 Ohm.
+# Sync notes
+Every GBS board comes with ~500 Ohm termination on the sync input. This termination is meant for (PC) VGA and most arcade boards.
 
-# Sync (with sync stripper)
-Compatibility with Sync on Composite or Sync on Luma can be improved by using a sync stripper, such as the LM1881.   
-Please build your circuit so that it has a 75 Ohm to ground (termination) resistor on the LM1881 video input, as well as a 470 Ohm series (attenuation) resistor on the sync output.   
-The 75 Ohm input resistor is the required termination for the source.   
+Csync from consoles should be fine without additional termination but the input may not behave well with other kinds of sync.
+
+
+If you want to use the RGBS input for regular video-level sync sources, the GBS requires one additional 100 Ohm resistor to ground on the sync input.<br>Together with the ~500 Ohm factory resistor, this will bring the total termination closer to TV levels (75 Ohms).
+
+# Using a Sync Stripper
+Compatibility with Sync-on-Composite or Sync-on-Luma can be improved by using a sync stripper, such as the LM1881.   
+It is recommended that you build your circuit so that it has a 75 Ohm to ground (termination) resistor on the LM1881 video input, as well as a 470 Ohm series (attenuation) resistor on the sync output.   
+The 75 Ohm input resistor on the chip's input provides a suitable connection for the source signal.
 The 470 Ohm series resistor on the CSync output of the LM1881 lowers the voltage to safe levels for the GBS.   
 
-Your extracted Sync can now be connected to the "S" (sync input) pin of the GBS.   
+Your extracted Sync signal can now be connected to the "S" (sync input) pin of the GBS.   
 
 User viletim shows a good LM1881 circuit here:   
 https://shmups.system11.org/viewtopic.php?f=6&t=55948&p=1153713#p1153713   
 https://shmups.system11.org/viewtopic.php?p=1153077#p1153077   
 
-Note that his circuit omits the Rset resistor and capacitor. This works for CSync generation, but the VSync output will not work. This is not a problem for this application, as we are only interested in the CSync signal.   
+Note that his circuit omits the _Rset_ resistor and capacitor. This works for CSync generation, but the VSync output will not work. This is not a problem for this application, as we are only interested in the CSync signal.   
 
-Also note that the LM1881 requires 5V to operate, but that the GBS only makes 3.3V easily available.   
-5V for the LM1881 needs to be sourced elsewhere, from the GBS power input, for example.
+Also note that the LM1881 requires 5V to operate, but the GBS only makes 3.3V easily available on its headers.
+The 5V power for the LM1881 needs to be sourced elsewhere. The GBS board's power input may be a good option, assuming your DC power supply is decent.
   
-I successfully tested the sync stripper at just 3.3V (then with the output 470 Ohm resistor removed).   
-This is not recommended though, and the LM1881 will have a hard time with some signals.   
+One user has successfully used the sync stripper at just 3.3V with the output 470 Ohm resistor removed.   
+This is not recommended though, since the LM1881 will have a hard time with some signals when undervolted like this.   
