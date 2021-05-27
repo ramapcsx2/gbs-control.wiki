@@ -7,7 +7,7 @@ http://arduino.esp8266.com/stable/package_esp8266com_index.json
 ![Preferences](https://i.imgur.com/rFCvLxl.png)
 
 Go to "Tools" > "Board:" > "Boards Manager ...", search for "esp8266" and install "esp8266 by ESP8266 Community",   
-version 2.6.3 (or newer):
+version 2.6.3 (or newer) *EDIT*: Do not use any version > 3.0.0, it is reported to break things!:
 
 ![Preferences](https://i.imgur.com/i6XGPwl.png)
 
