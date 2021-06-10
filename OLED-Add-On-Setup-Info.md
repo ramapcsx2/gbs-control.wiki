@@ -1,6 +1,6 @@
 ### NOTE: This OLED Add-On is completely optional to GBS-Control. If you choose not to install it, your GBS-Control board will still operate normally.
 
-This addon is not meant to replace the Web UI and was just a means to help select the more common settings. This is still a work-in-progress to add more features in the future. 
+This addon is not meant to replace the Web UI and was/is just a means to help select the more common settings. This is still a work-in-progress to add more features in the future. 
 
 ## Installation:
 - Materials Needed:
