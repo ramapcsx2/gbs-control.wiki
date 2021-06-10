@@ -33,7 +33,10 @@ Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the foll
 - ESP8266-ping by @bluemurder (used to debug WiFi connection issues, have the ESP8266 ping your router)   
   https://github.com/bluemurder/ESP8266-ping
 
-  
+### OLED Add-on Library
+The OLED functionality is _completely_ optional for GBS-Control. However, the OLED driver library is still needed for compilation. You can install it via the Arduino Library Manager like the previous libraries mentioned.
+"Sketch" > "Include Library" > "Manage Libraries" > "ESP8266 and ESP32 OLED driver for SSD1306 displays"
+https://github.com/ThingPulse/esp8266-oled-ssd1306
 ## Download gbs-control, Compile and Upload
 - download the current master .zip (https://github.com/ramapcsx2/gbs-control/archive/master.zip)
 - (alternative): if using a Git client, checkout gbs-control (https://github.com/ramapcsx2/gbs-control.git)   
