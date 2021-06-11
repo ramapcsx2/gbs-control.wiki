@@ -5,7 +5,7 @@ This addon is not meant to replace the Web UI and was/is just a means to help se
 ## Installation:
 - Materials Needed:
    * 1x I2C 0.96" OLED Screen
-   * 1x Rotary Encoder
+   * 1x Rotary Encoder (EC11)
    * 2x 0.47uF Capacitors (50V, Electrolytic)
 
 - Schematic:
