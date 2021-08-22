@@ -26,19 +26,20 @@ Download these 2 libraries from Github (green "Clone or download" button) and ex
 (On Windows: "Documents\Arduino\libraries" or full path: "C:\Users\rama\Documents\Arduino\libraries")   
 https://github.com/me-no-dev/ESPAsyncTCP   
 https://github.com/me-no-dev/ESPAsyncWebServer   
-![Libraries](https://i.imgur.com/BR2olsh.png)
-
-### Optional Libraries
-Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
-- ESP8266-ping by @bluemurder (used to debug WiFi connection issues, have the ESP8266 ping your router)   
-  https://github.com/bluemurder/ESP8266-ping
-
 ### OLED Add-on Library
 The OLED functionality is _completely_ optional for GBS-Control. However, the OLED driver library is still needed for compilation. You can install it via the Arduino Library Manager like the previous libraries mentioned.
 
 "Sketch" > "Include Library" > "Manage Libraries" > "ESP8266 and ESP32 OLED driver for SSD1306 displays"
 
-https://github.com/ThingPulse/esp8266-oled-ssd1306
+https://github.com/ThingPulse/esp8266-oled-ssd1306   
+
+![Libraries](https://i.imgur.com/BR2olsh.png)
+
+
+### Optional Libraries
+Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
+- ESP8266-ping by @bluemurder (used to debug WiFi connection issues, have the ESP8266 ping your router)   
+  https://github.com/bluemurder/ESP8266-ping
 
 ## Download gbs-control, Compile and Upload
 - download the current master .zip (https://github.com/ramapcsx2/gbs-control/archive/master.zip)
