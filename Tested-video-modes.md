@@ -4,8 +4,8 @@
 # Atari ST family
 | Input | Graphics chip | Mode no | Type | Resolution |  Refresh (V)  | Refresh (H) | Works | Comments   |
 |-------|---------------|---------|------|------------|---------------|-------------|-------|------------|
-|  VGA  |  Shifter      |   Low   |  RGB |   320x200  | 50 Hz / 60 Hz |  15.75 KHz  |   NO  | Jumps on STFM, works on Mega ST ([#198](https://github.com/ramapcsx2/gbs-control/issues/198)) |
-|  VGA  |  Shifter      |  Medium |  RGB |   640x200  | 50 Hz / 60 Hz |  15.75 KHz  |  ???  |            |
+|  VGA  |  Shifter      |   Low   |  RGB |   320x200  | 50 Hz / 60 Hz |  15.75 KHz  |   YES  | Jumps on STFM, works on Mega ST and STE ([#198](https://github.com/ramapcsx2/gbs-control/issues/198)) |
+|  VGA  |  Shifter      |  Medium |  RGB |   640x200  | 50 Hz / 60 Hz |  15.75 KHz  |  YES  |  Tested on STE          |
 |  VGA  |  Shifter      |   High  |  RGB |   640x400  |     72 Hz     |  31.50 KHz  |   NO  | Stops working after a few seconds ([#190](https://github.com/ramapcsx2/gbs-control/issues/190)) |
 
 # IBM PC and compatibles
