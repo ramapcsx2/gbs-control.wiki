@@ -1,6 +1,6 @@
 * [Atari ST family](atari-st-family)
 * [IBM PC and compatibles](ibm-pc-and-compatibles)
-* [Macintosh]
+* [Macintosh](macintosh)
 
 # Atari ST family
 | Input | Graphics chip | Mode no | Type | Resolution |  Refresh (V)  | Refresh (H) | Works | Comments   |
