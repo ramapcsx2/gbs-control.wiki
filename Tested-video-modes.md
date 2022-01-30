@@ -139,7 +139,7 @@
 
 | Input | Graphics chip | Mode no | Type | Resolution | Refresh (V) | Refresh (H) | Works | Comments   |
 |-------|---------------|---------|------|------------|-------------|-------------|-------|------------|
-|  VGA  |      N/A      |   ????  | ???? |  512×342   |   60.15Hz   |  22.25KHz   | YES*  | Tested with a Power R Model 2703 on a Mac SE. *Right side show a big vertical green bar instead of proper output. Similar [adapter](http://www.waveguide.se/?article=compact-mac-video-adapter) to out video from Macintosh SE. |
+|  VGA  |      N/A      |   ????  | ???? |  512×342   |   60.15Hz   |  22.25KHz   | YES*  | Tested with a Power R Model 2703 on a Mac SE. *Right side shows a big vertical green bar instead of proper output. Similar [adapter](http://www.waveguide.se/?article=compact-mac-video-adapter) to output video from Macintosh SE. |
 
 * BIOS means the video mode is set up using INT 10h to call the VGA BIOS
 * VGA means the video card registers are changed directly bypassing the BIOS
