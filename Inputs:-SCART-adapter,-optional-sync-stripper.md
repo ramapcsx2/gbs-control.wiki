@@ -1,5 +1,5 @@
 # SCART RGB to VGA adapter
-If you want to build an adapter, here is some good inspiration: https://shmups.system11.org/viewtopic.php?f=6&t=35423
+If you want to build an adapter, here is some good inspiration: https://tomdalby.com/other/gbs8200.html Use the "GBS-8200 SCART Circuit v2" picture as a guide and ignore the LM1881 chip, just connect the wires from the 8 pin JST HX connector to the female SCART socket then add the 100 Ohm resistor (if needed, see below for the details).
 
 The ArcadeForge Sync Strike is a solution that will work, if you don't want to build an adapter yourself.   
 http://arcadeforge.net/Scaler-and-Strike-Devices/Sync-Strike::15.html?language=en   
