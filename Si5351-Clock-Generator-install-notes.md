@@ -23,4 +23,4 @@ If you don't want to place the clock generator to the heat sink, then you can al
 
 This is more a technique for advanced builders. If you don't have the right tools, then it is OK if you place the board to the top of the heatsink.
 
-![Closeup of the clock gen placed to the potentiometer location]https://user-images.githubusercontent.com/3519517/159733516-bcff58ba-ffef-4f89-9cb6-ce31d48bca01.jpg
+![Closeup of the clock gen placed to the potentiometer location](https://user-images.githubusercontent.com/3519517/159733516-bcff58ba-ffef-4f89-9cb6-ce31d48bca01.jpg)
