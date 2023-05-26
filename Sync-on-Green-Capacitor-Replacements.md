@@ -1,3 +1,6 @@
+**Update to old update:**   
+Sometimes still required..   
+**///////////**
 **Update:**   
 This modification is not required anymore.   
 Gbscontrol now uses an undocumented clamping level bit to work well with the default capacitors.   
