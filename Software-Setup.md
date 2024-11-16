@@ -25,7 +25,7 @@ Plug your board into a free USB port on your PC and select the detected COM port
 Download these 2 libraries from Github (green "Clone or download" button) and extract to Arduino libraries folder.   
 (On Windows: "Documents\Arduino\libraries" or full path: "C:\Users\rama\Documents\Arduino\libraries")   
 https://github.com/me-no-dev/ESPAsyncTCP   
-https://github.com/me-no-dev/ESPAsyncWebServer   
+https://github.com/me-no-dev/ESPAsyncWebServer v2.10.8
 ### OLED Add-on Library
 The OLED functionality is _completely_ optional for GBS-Control. However, the OLED driver library is still needed for compilation. You can install it via the Arduino Library Manager like the previous libraries mentioned.
 
